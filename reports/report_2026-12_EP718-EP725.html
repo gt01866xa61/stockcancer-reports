@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta name="stockcancer-font-scale" content="1.5">
+  <meta name="stockcancer-layout" content="wide-1320-v1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>股癌滾動月報 2026-12｜EP718–EP725</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #fafaf7; color: #1f2937; font-family: "Noto Sans TC", "PingFang TC", sans-serif; line-height: 1.8; font-size: 22.5px; /* stockcancer-font-base:15px */ }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 40px 18px 88px; }
+    .hero, .block { background: #fff; border: 1px solid #ececec; border-radius: 14px; padding: 30px; margin: 0 0 24px; box-shadow: 0 3px 18px rgba(31,41,55,.05); }
+    h1 { margin: 0 0 8px; font-size: 45px; /* stockcancer-font-base:30px */ line-height: 1.35; }
+    h2 { margin: 0 0 14px; font-size: 33px; /* stockcancer-font-base:22px */ line-height: 1.4; }
+    h3 { margin: 0 0 8px; font-size: 25.5px; /* stockcancer-font-base:17px */ }
+    .sub, .why, .en { color: #7b8794; }
+    .en { font-size: 18px; /* stockcancer-font-base:12px */ letter-spacing: 1px; margin-left: 8px; }
+    .kpi { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; margin-top: 20px; }
+    .k { min-height: 104px; background: #f7f7f4; border: 1px solid #ececec; border-radius: 10px; padding: 12px 8px; text-align: center; }
+    .num { color: #c2410c; font-size: 39px; /* stockcancer-font-base:26px */ font-weight: 800; line-height: 1.15; }
+    .lab { margin-top: 8px; color: #6b7280; font-size: 18px; /* stockcancer-font-base:12px */ }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; background: #1f2937; border-radius: 12px; padding: 14px; margin: 0 0 24px; }
+    .toc a { color: #fff; background: #374151; border-radius: 7px; text-decoration: none; padding: 7px 10px; font-size: 19.5px; /* stockcancer-font-base:13px */ }
+    .story { padding: 12px 0; border-bottom: 1px solid #ececec; }
+    .story:last-child { border-bottom: 0; }
+    .date-tag { color: #c2410c; font-weight: 800; margin-right: 8px; }
+    .topic-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    .t { min-height: 118px; border-radius: 10px; background: #f7f7f4; padding: 14px; }
+    .t b { display: block; font-size: 22.5px; /* stockcancer-font-base:15px */ line-height: 1.45; }
+    .cnt { display: inline-block; color: #c2410c; font-size: 18px; /* stockcancer-font-base:12px */ margin-top: 10px; }
+    .flowgroup { margin: 16px 0; }
+    .gtitle { font-weight: 700; margin-bottom: 8px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; }
+    .chip { display: inline-block; padding: 5px 8px; border-radius: 8px; background: #ececec; font-size: 18px; /* stockcancer-font-base:12px */ }
+    .chip.bull, .schip.bull { background: #d4e8d4; }
+    .chip.bear, .schip.bear { background: #e8d4d4; }
+    .chip.watch, .schip.watch { background: #ede5cf; }
+    .n { opacity: .75; }
+    .shift { padding: 14px 0; border-bottom: 1px solid #ececec; }
+    .shift:last-child { border-bottom: 0; }
+    .path { margin: 8px 0; display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+    .schip { display: inline-block; background: #ececec; border-radius: 7px; padding: 4px 7px; font-size: 18px; /* stockcancer-font-base:12px */ }
+    .grp { margin-top: 16px; font-weight: 800; }
+    .grp.buy { color: #167a3f; }
+    .grp.sell { color: #b42318; }
+    .grp.hold { color: #8a5d00; }
+    .grp.plan { color: #5f6b7a; }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0 18px; font-size: 19.5px; /* stockcancer-font-base:13px */ }
+    th, td { text-align: left; vertical-align: top; padding: 9px; border-bottom: 1px solid #ececec; }
+    th { color: #6b7280; font-weight: 700; }
+    .ep { color: #c2410c; font-weight: 700; white-space: nowrap; }
+    .law { background: #fff5ec; border-left: 4px solid #c2410c; border-radius: 8px; padding: 13px 15px; margin: 10px 0; }
+    .watch-list { padding-left: 22px; margin: 0; }
+    .watch-list li { margin: 8px 0; }
+    .mood { background: #f7f7f4; border-radius: 10px; padding: 16px; }
+    .backtop { position: fixed; right: 18px; bottom: 18px; background: #1f2937; color: #fff; border-radius: 22px; padding: 9px 14px; text-decoration: none; font-size: 19.5px; /* stockcancer-font-base:13px */ }
+    .tracker-summary { margin-top: 14px; color: #5f6b7a; }
+    .tracker-carryovers { margin-top: 16px; }
+    .carryover-view { margin-top: 10px; padding: 12px; border-left: 3px solid #c2410c; background: #fff7ed; }
+    .tracker-meta { margin-top: 4px; color: #5f6b7a; }
+    .tracker-retirements { margin-top: 16px; }
+    .retired-view { margin-top: 10px; padding: 12px; border-left: 3px solid #6b7280; background: #f3f4f6; }
+    @media (max-width: 900px) { .kpi { grid-template-columns: repeat(4, minmax(0, 1fr)); } .topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .wrap { padding: 20px 12px 78px; } .hero, .block { padding: 20px; } .kpi { grid-template-columns: repeat(2, minmax(0, 1fr)); } .topic-grid { grid-template-columns: 1fr; } table { font-size: 18px; /* stockcancer-font-base:12px */ } }
+    @media (max-width: 640px) {
+      #moves table.position-snapshot td:nth-child(1)::before { content: '部位：'; }
+      #moves table.position-snapshot td:nth-child(2)::before { content: '狀態：'; }
+      #moves table.position-snapshot td:nth-child(3)::before { content: '最後揭露：'; }
+    }
+    .hero .sub, .check-note { max-inline-size: 40em; color: #475569; overflow-wrap: anywhere; }
+    .hero .sub { margin: 8px 0; }
+    .hero .dek { max-inline-size: 40em; margin: 12px 0; }
+    .kpi .k.txt .num { overflow-wrap: anywhere; }
+    .story { display: grid; grid-template-columns: 7em minmax(0,1fr); gap: 4px 18px; }
+    .story p, .lens p, .t p { margin: 0; }
+    .lens-title { margin: 28px 0 12px; }
+    .lenses { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+    .lens { padding: 18px 20px; border-radius: 10px; background: #f7f7f4; min-width: 0; overflow-wrap: anywhere; }
+    .lens h3 { line-height: 1.5; }
+    .lens p + p { margin-top: 10px; }
+    .lens.key { background: #fff5ec; border-top: 3px solid #c2410c; }
+    .lens strong, .watch-list b { color: #1f2937; }
+    .t { display: flex; flex-direction: column; gap: 8px; overflow-wrap: anywhere; }
+    .t p { line-height: 1.6; }
+    .t .cnt { margin-top: auto; font-weight: 700; }
+    .law p { margin: 6px 0; }
+    .law .p { color: #475569; }
+    .watch-list li { max-inline-size: 40em; }
+    .check-note a { color: #c2410c; }
+    @media (max-width: 900px) {
+      .story, .lenses { grid-template-columns: minmax(0,1fr); }
+      .lens { padding: 14px; }
+    }
+  </style>
+  <style id="stockcancer-wide-layout">
+.wrap { width: 100%; max-width: 1320px; }
+.card, .block, .grid3 > *, .cols3 > * { min-width: 0; }
+.grid3, .cols3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ticker { max-width: 100%; overflow-wrap: anywhere; }
+
+.story p, .why, .watchlist li, .mood,
+.card > .core, .card > .note, .card > .mechanism,
+.card > .risk, .card > .action, .card > blockquote {
+  max-inline-size: 40em;
+  overflow-wrap: anywhere;
+}
+.law .p, .law .q { max-inline-size: 40em; }
+.kpi .lab, .law .q { line-break: strict; overflow-wrap: anywhere; padding-inline-end: 1em; }
+
+@media (min-width: 1024px) {
+  .grid3, .cols3 { gap: 24px; }
+  .kpi { gap: 12px; }
+  .tgrid { gap: 16px; }
+}
+@media (max-width: 900px) and (min-width: 641px) {
+  .grid3, .cols3 { grid-template-columns: 1fr; }
+  .kpi { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .kpi .k.txt { grid-column: 1 / -1; }
+  .tgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .grid3, .cols3 { grid-template-columns: 1fr; }
+}
+  </style>
+  <style id="stockcancer-font-scale-layout">
+@media (max-width: 640px) {
+  .card, section { min-width: 0; }
+  table { table-layout: fixed; max-width: 100%; }
+  th, td { white-space: normal; overflow-wrap: anywhere; word-break: break-word; }
+  .ticker, code, a { max-width: 100%; overflow-wrap: anywhere; word-break: break-word; }
+
+  #card-11 table, #moves table, #card-11 tbody, #moves tbody { display: block; width: 100%; overflow: visible; }
+  #card-11 thead, #moves tr:has(th) { display: none; }
+  #card-11 tbody tr, #moves tr:has(td) { display: block; padding: 12px 0; border-bottom: 1px solid #ececec; }
+  #card-11 td, #moves td { display: block; width: auto; min-width: 0; padding: 4px 0; border: 0; white-space: normal; }
+  #card-11 td::before, #moves td::before { font-weight: 700; color: #777; }
+  #card-11 td:nth-child(1)::before { content: '標的／部位：'; }
+  #card-11 td:nth-child(2)::before { content: '本集狀態：'; }
+  #card-11 td:nth-child(3)::before { content: '依據：'; }
+  #moves td:nth-child(1)::before { content: '集數：'; }
+  #moves td:nth-child(2)::before { content: '標的／部位：'; }
+  #moves td:nth-child(3)::before { content: '動作／狀態：'; }
+}
+  </style>
+<style id="stockcancer-report-continuity">
+  .heatmap-wrap { margin: 6px 0 18px; }
+  table.heatmap { border-collapse: separate; border-spacing: 3px; width: 100%; table-layout: fixed; }
+  table.heatmap th { text-align: center; padding: 2px 0; }
+  table.heatmap th:first-child { width: 38%; text-align: left; }
+  td.hm-name { padding: 3px 4px 3px 0; overflow-wrap: anywhere; line-height: 1.35; }
+  td.hm { text-align: center; border-radius: 4px; font-weight: 700; padding: 3px 0; }
+  td.hm.bull { background: #dcefdc; color: #166534; }
+  td.hm.watch { background: #f1e9d4; color: #92400e; }
+  td.hm.neu { background: #efefed; color: #555555; }
+  td.hm.bear { background: #eedcdc; color: #b91c1c; }
+  td.hm.hm-none { background: #f7f7f4; }
+  .hm-tag { display: inline-block; margin-left: 4px; color: #c2410c; border: 1px solid #f2c9a8; border-radius: 4px; padding: 0 4px; }
+  .hm-tag.hm-trk { color: #4a6fa5; border-color: #c4d3ea; }
+  .continuity { margin-top: 18px; border-top: 1px dashed #e6e6e0; padding-top: 10px; }
+  .xw-row { margin: 10px 0; }
+  .xw-route { display: block; margin: 4px 0; }
+  .steady-list { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+  .steady-item { border-radius: 6px; padding: 2px 9px; background: #f4f4f0; }
+  .steady-item.bull { background: #dcefdc; }
+  .steady-item.watch { background: #f1e9d4; }
+  .steady-item.bear { background: #eedcdc; }
+  .steady-item.neu { background: #efefed; }
+  .snapshot { margin: 6px 0 14px; }
+  table.position-snapshot td { vertical-align: top; }
+  .ms-note { color: #8a8a8a; }
+  details.row-detail { display: inline; color: #8a8a8a; }
+  details.row-detail > summary { display: inline; cursor: pointer; color: #c2410c; margin-left: 4px; }
+  @media (max-width: 640px) {
+    table.position-snapshot thead { display: none; }
+    table.position-snapshot tr, table.position-snapshot td { display: block; width: 100%; border: 0; }
+    table.position-snapshot tr { border-bottom: 1px solid #e9e9e6; padding: 6px 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap" id="top">
+  <div class="hero">
+    <h1>退訂 Claude，為什麼還留著 ANT？</h1>
+    <p class="sub">股癌滾動月報｜2026-12｜EP718–EP725<br>官方發布日 11/28–12/23．本期完成日 12/23</p>
+    <p class="dek">他停掉 Claude，改把錢花在其他 AI 工具上，總支出反而增加。身為股東，他還想參與前沿模型公司的行情，卻擔心客戶跟自己一樣，說換就換。這次他講清楚了 Anthropic 的退場條件，沒說已經賣掉。</p>
+    <p class="dek"><b>同一筆錢，從兩頭看。</b>用戶願意付費，利潤會留給模型商，還是懂行業、握有客戶的軟體公司？企業願意編資安預算，要過幾關才會變成網通晶片的訂單？</p>
+    <div class="kpi">
+      <div class="k"><div class="num">8</div><div class="lab">涵蓋集數</div></div>
+      <div class="k"><div class="num">14</div><div class="lab">看多提及</div></div>
+      <div class="k"><div class="num">10</div><div class="lab">看空提及</div></div>
+      <div class="k"><div class="num">52</div><div class="lab">觀望提及</div></div>
+      <div class="k"><div class="num">44</div><div class="lab">部位與風控揭露</div></div>
+      <div class="k"><div class="num">3</div><div class="lab">看法轉變（1 標的）</div></div>
+      <div class="k txt"><div class="num">誰收錢</div><div class="lab">本窗核心框架</div></div>
+    </div>
+  </div>
+  <div class="toc"><a href="#narrative">這 8 集的故事線</a><a href="#topics">熱門題材</a><a href="#flow">立場分布</a><a href="#shifts">看法轉變</a><a href="#moves">部位與風控</a><a href="#laws">投資心法</a><a href="#watch">先放著觀察</a><a href="#mood">情緒與筆記</a></div>
+  <div class="block" id="narrative">
+    <h2>這 8 集的故事線<span class="en">NARRATIVE</span></h2>
+    <div class="story"><span class="date-tag">11/28 EP718</span><p><b>先留得住現金。</b>他沿途買指數，跌到最低那段反而不敢再買。手上現金不多，已試買和 AI 關聯較低的股票，打算等反彈再騰出資金。</p></div>
+    <div class="story"><span class="date-tag">12/2 EP719</span><p><b>反彈來了，開始減碼。</b>股票已經賣掉一部分，想留 15% 至 20% 現金。美股開始注意資安能否接棒，台積電則因其他股票跌得更深，顯得相對貴了。</p></div>
+    <div class="story"><span class="date-tag">12/5 EP720</span><p><b>誰拿到新增預算？</b>他看好資安支出，也交代先前減的是部分中大型動能股和題材硬體股。這時他估計現金已有一成半至兩成，另透露持有 Anthropic。</p></div>
+    <div class="story"><span class="date-tag">12/9 EP721</span><p><b>交貨晚了，誰墊錢？</b>同一批設備延後交付，Google 這類大客戶和靠續借周轉的小雲商，承受能力可能差很多。他仍留少量 AI 硬體，也開始嫌美股資安太貴。</p></div>
+    <div class="story"><span class="date-tag">12/12 EP722</span><p><b>財報好，股價卻沒跟上。</b>博通的成績達到甚至超過他的預期，行情仍不強。談到 NVIDIA，他想知道若設備留在公司帳上，折舊與閒置成本會落在誰身上。這波沒做原先考慮的避險空單。</p></div>
+    <div class="story"><span class="date-tag">12/16 EP723</span><p><b>模型變便宜，誰能留下價差？</b>他更看好美國應用端。若軟體售價守住，運算成本降下來才可能拉高毛利。他重申有 Anthropic，當天明說小額加碼的是未具名中小型股。</p></div>
+    <div class="story"><span class="date-tag">12/19 EP724</span><p><b>企業願意花錢買一個負責窗口。</b>他重新看好能統包多種服務的資安平台，開始留意舊網通設備是否需要換機。出國前已降低操作強度，總部位回到中性，仍有布局老 AI 或設備股。</p></div>
+    <div class="story"><span class="date-tag">12/23 EP725</span><p><b>付費的人換了供應商。</b>他退訂 Claude，升級 Grok 年費方案，卻仍持有 ANT。另一邊，市場已經在買網通晶片題材，他還在問設備廠手上的料什麼時候才會用完。</p></div>
+
+    <h2 class="lens-title">EP724 到 EP725｜美股逐項對照</h2>
+    <div class="lenses">
+      <div class="lens key">
+        <h3>再確認持有｜Anthropic（ANT）</h3>
+        <p>EP720、EP723 都說手上有。EP724 只在聽眾名單裡聽到近似代號，EP725 本人再度確認持有。這兩集都沒披露具名美股新買進或減碼。</p>
+        <p><strong>新增的是退場條件。</strong>他對公司信心有限，也怕股價跳空，說會分幾道設移動停利。若時機或情況不對才離場，未報觸發價、成本或比重。</p>
+      </div>
+      <div class="lens key">
+        <h3>看法更保留｜只賣模型的公司</h3>
+        <p>他願意為 AI 花更多錢，但換一家就能接著用。若用戶偏好也能帶走，原本熟悉的工具留得住多少人？他對模型商的長期獲利更沒把握。</p>
+        <p>在他的推演裡，上游算力供應商能影響毛利，後方又有對手逼著公司繼續投資。他想看退訂會不會拖累 ANT 的年化經常性收入，甚至說期待大幅落空。實際結果還不知道。</p>
+      </div>
+      <div class="lens">
+        <h3>偏好更明確｜科技巨頭與應用軟體</h3>
+        <p>上集看哪家公司能把用量變收入，這集再問客戶換掉它有多難。他比較喜歡能掌握算力、熟悉特定行業、累積客戶資料與信任的業者。只做一個功能的訂閱軟體，他反而擔心容易被取代。</p>
+        <p>他提到 Google 的 Gemini 可能接到轉來的用戶。Google（GOOG／GOOGL）與微軟（MSFT）的產品體驗，不等於他買了這兩檔股票。</p>
+      </div>
+      <div class="lens">
+        <h3>立場沒變｜資安看長，股價看短</h3>
+        <p>他仍看好企業長期增加資安支出。上集談平台能否多收服務費，這集提醒，當大家都在問時，資金可能早就買了一段。即使一兩年後業績漂亮，股價也可能早已反映。</p>
+        <p>上集舉的 Palo Alto Networks（PANW）、CrowdStrike（CRWD）、Cloudflare（NET）、Okta（OKTA）、Fortinet（FTNT）與 Zscaler（ZS），這集都沒有新的個股判斷。</p>
+      </div>
+      <div class="lens">
+        <h3>新提的環節｜Marvell（MRVL）</h3>
+        <p>上集問舊設備能不能更新，這集往上游多追一步。企業先找系統整合商盤點，也可能直接招標。真有換機需求，網通廠先用現有庫存，料不夠才向晶片廠補貨。</p>
+        <p>Marvell 是他舉的美國晶片廠例子。他說假如自己要參與，會先看用戶端網通設備（CPE）。設備和晶片沒像部分軟體股漲那麼遠，但短線資金也可能很快撤走。他沒說自己買了，也沒證實有新訂單。</p>
+      </div>
+      <div class="lens">
+        <h3>新提的名字｜聽眾談 CSCO、NBIS</h3>
+        <p>聽眾問到思科（CSCO）和台灣小型股，主持人回答的是整體資安行情有多擠。另一封來信提到先前有人買 Nebius（NBIS），用來說明不賣也是一種選擇。</p>
+        <p>兩檔都沒有本人的交易揭露。他還回顧自己當時沒參與新興算力雲商（Neo Cloud）行情。錯過大漲後，他仍在意這類公司的下跌風險。</p>
+      </div>
+      <div class="lens">
+        <h3>以前做過｜博通、軟體與資安</h3>
+        <p>EP724 回顧美股績效時說，當時手上有很多博通（AVGO），也參與過軟體和資安。沒有交代現在還剩多少，不能用上集的平台名單替他填持股。</p>
+        <p>EP725 另外回想幾年前跟著彼得林區買過一檔股票，結果幾乎賠光。他沒清楚說出公司名。這是舊經驗，和這次的部位無關。</p>
+      </div>
+      <div class="lens">
+        <h3>沒更新｜舊部位與個股判斷</h3>
+        <p>NVIDIA（NVDA）這次出現在開放模型和市場競爭的討論。台積電（TSM）用來比喻參與產業行情。兩者都沒有新的買賣或估值判斷。</p>
+        <p>上集舉例的摩根大通（JPM）、Arm（ARM）、英特爾（INTC）、AMD，以及聽眾提到的 APP、PLTR，這集都沒有更新。老 AI 和設備股的明細、總部位與現金比例也沒重報。</p>
+      </div>
+    </div>
+    <p class="check-note"><b>台股只看兩個指標。</b>他看到資金先湧進網通設備，又擴散到瑞昱、達發等晶片題材，講的是別人在買。衛星則看實際能載多少、送上去多少。他看好長期發展，但懷疑市場喊的短期規模，連漲後仍不急著追。</p>
+    <p class="check-note">以上的新提是和上一集相比。沒更新只代表缺少新說法，不能推定續抱或賣出。</p>
+  </div>
+  <div class="block" id="topics">
+    <h2>熱門題材<span class="en">TOPICS</span></h2>
+    <p class="why">每格計入有討論該問題的集數。同集可以談好幾個問題，提到一家公司也未必有交易。</p>
+    <div class="topic-grid">
+      <div class="t" data-episodes="718,719,720,721,722,723,724,725"><b>拿多少錢冒險</b><p>先留現金，再減少出手。到這集，他把風控講到單一持股的退場條件。</p><span class="cnt">8 集</span></div>
+      <div class="t" data-episodes="718,719,720,721,722,723,724,725"><b>衛星能送多少上去</b><p>先看相對強勢，再檢查發射頻率和載重。遠期商機不等於眼前出貨量。</p><span class="cnt">8 集</span></div>
+      <div class="t" data-episodes="718,719,720,721,722,723,724"><b>缺貨紅利能留多久</b><p>如果少了客戶搶料，報價還撐得住嗎？他更喜歡每台用得更多、採用率也上升的零件。</p><span class="cnt">7 集</span></div>
+      <div class="t" data-episodes="719,720,721,723,724,725"><b>資安預算落到誰手裡</b><p>平台可爭取整套服務費。設備廠要等換機，晶片廠還得等客戶補庫存。</p><span class="cnt">6 集</span></div>
+      <div class="t" data-episodes="720,723,724,725"><b>軟體能不能多收錢</b><p>他從觀察資金轉向，逐步問到運算成本、客戶付費意願和轉換成本。</p><span class="cnt">4 集</span></div>
+      <div class="t" data-episodes="721,722,723,725"><b>小雲商的時間壓力</b><p>設備交付、接上電力、開始收錢。每一步若延後，靠借款撐過去的成本就更重要。</p><span class="cnt">4 集</span></div>
+      <div class="t" data-episodes="720,723,725"><b>三次確認持有 ANT</b><p>先擔心跌幅，再質疑管理層的論點，最後談到移動停利。三次揭露不代表買了三次。</p><span class="cnt">3 集</span></div>
+      <div class="t" data-episodes="724,725"><b>從換機到補料</b><p>舊機若能更新，採購可能延後。就算設備賣得動，也要先看廠商還有多少現成的料。</p><span class="cnt">2 集</span></div>
+    </div>
+  </div>
+  <div class="block" id="flow">
+  <h2>立場分布<span class="en">SENTIMENT MAP</span></h2>
+  <div class="why">每個標的依本視窗「最後一次被提及」的立場分組，並標出最後集數；這不是實際資金流。⭐＝本視窗曾明示本人持有，不代表最新一集仍持有。</div>
+  <div class="heatmap-wrap">
+    <h3>立場熱圖（標的 × 集數）</h3>
+    <div class="why">每格是該集明確立場：多＝看多、望＝觀望、中＝中性、空＝看空，空白＝該集未表態；欄名為集數末兩碼。「轉」＝本窗有轉向，「追」＝持續追蹤中。</div>
+    <table class="heatmap">
+      <thead><tr><th>標的</th><th>18</th><th>19</th><th>20</th><th>21</th><th>22</th><th>23</th><th>24</th><th>25</th></tr></thead>
+      <tbody>
+      <tr data-hm-name="功率元件族群" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">功率元件族群<span class="hm-tag hm-trk">追</span></td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="台股大盤(指數)" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">台股大盤(指數)<span class="hm-tag hm-trk">追</span></td><td class="hm watch" data-hm-episode="718" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="719" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="720" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="723" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="724" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="725" data-hm-sentiment="watchful">望</td></tr>
+      <tr data-hm-name="台積電" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">台積電<span class="hm-tag hm-trk">追</span></td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="719" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="光通訊族群" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">光通訊族群<span class="hm-tag hm-trk">追</span></td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="記憶體族群" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">記憶體族群<span class="hm-tag hm-trk">追</span></td><td class="hm bear" data-hm-episode="718" data-hm-sentiment="bearish">空</td><td class="hm bear" data-hm-episode="719" data-hm-sentiment="bearish">空</td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm bear" data-hm-episode="722" data-hm-sentiment="bearish">空</td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="軟體/SaaS" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">軟體/SaaS<span class="hm-tag hm-trk">追</span></td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm bull" data-hm-episode="720" data-hm-sentiment="bullish">多</td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm bull" data-hm-episode="724" data-hm-sentiment="bullish">多</td><td class="hm bull" data-hm-episode="725" data-hm-sentiment="bullish">多</td></tr>
+      <tr data-hm-name="資安族群" data-hm-tracked="true" data-hm-shifted="true"><td class="hm-name">資安族群<span class="hm-tag">轉</span><span class="hm-tag hm-trk">追</span></td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="719" data-hm-sentiment="watchful">望</td><td class="hm bull" data-hm-episode="720" data-hm-sentiment="bullish">多</td><td class="hm watch" data-hm-episode="721" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="723" data-hm-sentiment="watchful">望</td><td class="hm bull" data-hm-episode="724" data-hm-sentiment="bullish">多</td><td class="hm bull" data-hm-episode="725" data-hm-sentiment="bullish">多</td></tr>
+      <tr data-hm-name="載板/ABF" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">載板/ABF<span class="hm-tag hm-trk">追</span></td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="零組件漲價題材" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">零組件漲價題材<span class="hm-tag hm-trk">追</span></td><td class="hm bear" data-hm-episode="718" data-hm-sentiment="bearish">空</td><td class="hm bear" data-hm-episode="719" data-hm-sentiment="bearish">空</td><td class="hm bear" data-hm-episode="720" data-hm-sentiment="bearish">空</td><td class="hm bear" data-hm-episode="721" data-hm-sentiment="bearish">空</td><td class="hm bear" data-hm-episode="722" data-hm-sentiment="bearish">空</td><td class="hm bear" data-hm-episode="723" data-hm-sentiment="bearish">空</td><td class="hm bear" data-hm-episode="724" data-hm-sentiment="bearish">空</td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="衛星供應鏈" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">衛星供應鏈<span class="hm-tag hm-trk">追</span></td><td class="hm watch" data-hm-episode="718" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="719" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="720" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="721" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="722" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="723" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="724" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="725" data-hm-sentiment="watchful">望</td></tr>
+      <tr data-hm-name="AI 雲端／算力基礎設施" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">AI 雲端／算力基礎設施<span class="hm-tag hm-trk">追</span></td><td class="hm watch" data-hm-episode="718" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="719" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="AMD（AMD）" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">AMD（AMD）<span class="hm-tag hm-trk">追</span></td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="ASIC 供應鏈" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">ASIC 供應鏈<span class="hm-tag hm-trk">追</span></td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="Broadcom／博通" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">Broadcom／博通<span class="hm-tag hm-trk">追</span></td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm bull" data-hm-episode="722" data-hm-sentiment="bullish">多</td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="CPU／Socket 供應鏈" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">CPU／Socket 供應鏈<span class="hm-tag hm-trk">追</span></td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="NVIDIA" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">NVIDIA<span class="hm-tag hm-trk">追</span></td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="722" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="SpaceX" data-hm-tracked="true" data-hm-shifted="false"><td class="hm-name">SpaceX<span class="hm-tag hm-trk">追</span></td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="AI 伺服器供應鏈" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">AI 伺服器供應鏈</td><td class="hm watch" data-hm-episode="718" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="719" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="721" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="722" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="723" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="724" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="Neo Cloud" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">Neo Cloud</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="721" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="722" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="723" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="725" data-hm-sentiment="watchful">望</td></tr>
+      <tr data-hm-name="台灣中小型股／櫃買指數" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">台灣中小型股／櫃買指數</td><td class="hm watch" data-hm-episode="718" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="719" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="723" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="美國 AI 應用端" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">美國 AI 應用端</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm bull" data-hm-episode="723" data-hm-sentiment="bullish">多</td><td class="hm bull" data-hm-episode="724" data-hm-sentiment="bullish">多</td><td class="hm bull" data-hm-episode="725" data-hm-sentiment="bullish">多</td></tr>
+      <tr data-hm-name="硬體股（跨市場）" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">硬體股（跨市場）</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="720" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="721" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="724" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="Anthropic（ANT）" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">Anthropic（ANT）</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="720" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="723" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="725" data-hm-sentiment="watchful">望</td></tr>
+      <tr data-hm-name="一般網通設備" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">一般網通設備</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="724" data-hm-sentiment="watchful">望</td><td class="hm watch" data-hm-episode="725" data-hm-sentiment="watchful">望</td></tr>
+      <tr data-hm-name="人工石墨片" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">人工石墨片</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="723" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="太陽能族群" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">太陽能族群</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="719" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="民間消費（非科技）" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">民間消費（非科技）</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="721" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="科技巨頭" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">科技巨頭</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm bull" data-hm-episode="725" data-hm-sentiment="bullish">多</td></tr>
+      <tr data-hm-name="美國公債" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">美國公債</td><td class="hm watch" data-hm-episode="718" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="被動元件族群" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">被動元件族群</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="719" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="軟銀（原文：軟銀）" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">軟銀（原文：軟銀）</td><td class="hm watch" data-hm-episode="718" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="電力供應鏈" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">電力供應鏈</td><td class="hm watch" data-hm-episode="718" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="網通晶片" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">網通晶片</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="725" data-hm-sentiment="watchful">望</td></tr>
+      <tr data-hm-name="廣達" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">廣達</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="721" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="機器人/工具機" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">機器人/工具機</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="721" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="724" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="蘋果" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">蘋果</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="721" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="Costco（COST）" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">Costco（COST）</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="721" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="Google" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">Google</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm neu" data-hm-episode="721" data-hm-sentiment="neutral">中</td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      <tr data-hm-name="IPC 族群" data-hm-tracked="false" data-hm-shifted="false"><td class="hm-name">IPC 族群</td><td class="hm hm-none" data-hm-episode="718" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="719" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="720" data-hm-sentiment=""></td><td class="hm watch" data-hm-episode="721" data-hm-sentiment="watchful">望</td><td class="hm hm-none" data-hm-episode="722" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="723" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="724" data-hm-sentiment=""></td><td class="hm hm-none" data-hm-episode="725" data-hm-sentiment=""></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="flowgroup">
+    <div class="gtitle">🟢 視窗內最後一次提及為看多｜累計 14 cover・5 檔</div>
+    <div class="chips">
+      <span class="chip bull">資安族群 <span class="n">6集</span>・最後 EP725</span>
+      <span class="chip bull">美國 AI 應用端 <span class="n">3集</span>・最後 EP725</span>
+      <span class="chip bull">軟體/SaaS <span class="n">3集</span>・最後 EP725</span>
+      <span class="chip bull">科技巨頭 <span class="n">1集</span>・最後 EP725</span>
+      <span class="chip bull">Broadcom／博通 <span class="n">1集</span>・最後 EP722</span>
+    </div>
+  </div>
+  <div class="flowgroup">
+    <div class="gtitle">🔴 視窗內最後一次提及為看空｜累計 10 cover・2 檔</div>
+    <div class="chips">
+      <span class="chip bear">零組件漲價題材 <span class="n">7集</span>・最後 EP724</span>
+      <span class="chip bear">記憶體族群 <span class="n">3集</span>・最後 EP722</span>
+    </div>
+  </div>
+  <div class="flowgroup">
+    <div class="gtitle">🟡 視窗內最後一次提及為觀望｜累計 52 cover・24 檔</div>
+    <div class="chips">
+      <span class="chip watch">衛星供應鏈 <span class="n">8集</span>・最後 EP725</span>
+      <span class="chip watch">台股大盤(指數) <span class="n">6集</span>・最後 EP725</span>
+      <span class="chip watch">AI 伺服器供應鏈 <span class="n">6集</span>・最後 EP724</span>
+      <span class="chip watch">Neo Cloud <span class="n">4集</span>・最後 EP725</span>
+      <span class="chip watch"><span class="own">⭐</span>台灣中小型股／櫃買指數 <span class="n">3集</span>・最後 EP723</span>
+      <span class="chip watch">硬體股（跨市場） <span class="n">3集</span>・最後 EP724</span>
+      <span class="chip watch"><span class="own">⭐</span>Anthropic（ANT） <span class="n">3集</span>・最後 EP725</span>
+      <span class="chip watch">一般網通設備 <span class="n">2集</span>・最後 EP725</span>
+      <span class="chip watch">AI 雲端／算力基礎設施 <span class="n">2集</span>・最後 EP719</span>
+      <span class="chip watch">人工石墨片 <span class="n">1集</span>・最後 EP723</span>
+      <span class="chip watch">太陽能族群 <span class="n">1集</span>・最後 EP719</span>
+      <span class="chip watch">台積電 <span class="n">1集</span>・最後 EP719</span>
+      <span class="chip watch">民間消費（非科技） <span class="n">1集</span>・最後 EP721</span>
+      <span class="chip watch">美國公債 <span class="n">1集</span>・最後 EP718</span>
+      <span class="chip watch">被動元件族群 <span class="n">1集</span>・最後 EP719</span>
+      <span class="chip watch">軟銀（原文：軟銀） <span class="n">1集</span>・最後 EP718</span>
+      <span class="chip watch">電力供應鏈 <span class="n">1集</span>・最後 EP718</span>
+      <span class="chip watch">網通晶片 <span class="n">1集</span>・最後 EP725</span>
+      <span class="chip watch">廣達 <span class="n">1集</span>・最後 EP721</span>
+      <span class="chip watch">機器人/工具機 <span class="n">1集</span>・最後 EP724</span>
+      <span class="chip watch">蘋果 <span class="n">1集</span>・最後 EP721</span>
+      <span class="chip watch">Costco（COST） <span class="n">1集</span>・最後 EP721</span>
+      <span class="chip watch">IPC 族群 <span class="n">1集</span>・最後 EP721</span>
+      <span class="chip watch">NVIDIA <span class="n">1集</span>・最後 EP722</span>
+    </div>
+  </div>
+  <div class="flowgroup">
+    <div class="gtitle">⚪ 先放著觀察（視窗內最後一次提及為中性）｜累計 1 cover・1 檔</div>
+    <div class="chips">
+      <span class="chip">Google <span class="n">1集</span>・最後 EP721</span>
+    </div>
+  </div>
+</div>
+
+<div class="block" id="shifts">
+  <h2>看法轉變<span class="en">SENTIMENT SHIFTS・3 次／1 標的</span></h2>
+  <div class="shift"><b>資安族群</b><div class="path"><span class="schip watch">EP719 觀望</span>→<span class="schip bull">EP720 看多</span>→<span class="schip watch">EP721、723 觀望</span>→<span class="schip bull">EP724–725 看多</span></div><div class="why">EP719 觀察資金接棒，EP720 看多企業預算。EP721 因價格偏貴轉觀望，EP723 擔心短錢撤出。EP724 看好多收統包服務費，EP725 仍看好需求，往設備和晶片追訂單。連續跳空的股價可能早已反映業績。</div></div>
+  <div class="tracker-summary">持續追蹤 17 個既有觀點；KPI 只計本 8 集實際轉向，不重複計入維持原立場者。</div>
+  <div class="tracker-carryovers">
+    <h3>持續追蹤</h3>
+    <div class="carryover-view"><b>功率元件族群</b><div class="tracker-meta">追蹤起點 EP700・最後明確提及 EP702</div><div class="why">EP725 未提及，維持 EP702 的既有看多立場。</div></div>
+    <div class="carryover-view"><b>台股大盤(指數)</b><div class="tracker-meta">追蹤起點 EP689・最後明確提及 EP725</div><div class="why">EP725 維持觀望。資金集中在衛星和資安等少數題材，未必能拉動大盤。自述參與已很低，沒有更新指數部位。</div></div>
+    <div class="carryover-view"><b>台積電</b><div class="tracker-meta">追蹤起點 EP690・最後明確提及 EP719</div><div class="why">EP725 提及台積電是為了說明缺少龍頭可能跟不上市場，未更新立場；維持 EP719 觀望。沒有新買賣。</div></div>
+    <div class="carryover-view"><b>光通訊族群</b><div class="tracker-meta">追蹤起點 EP699・最後明確提及 EP717</div><div class="why">EP725 未提及，維持 EP717 的既有看多立場。</div></div>
+    <div class="carryover-view"><b>記憶體族群</b><div class="tracker-meta">追蹤起點 EP716・最後明確提及 EP722</div><div class="why">EP725 提及財報好時股價可能已經漲完，未更新立場；維持 EP722 對高價交易的看空立場。未談新報價。</div></div>
+    <div class="carryover-view"><b>軟體/SaaS</b><div class="tracker-meta">追蹤起點 EP706・最後明確提及 EP725</div><div class="why">EP725 仍看好有行業知識、客戶資料和信任的整合型軟體。單一功能容易被取代，並非全面看好。</div></div>
+    <div class="carryover-view"><b>載板/ABF</b><div class="tracker-meta">追蹤起點 EP707・最後明確提及 EP710</div><div class="why">EP725 未提及，維持 EP710 的既有觀望立場。</div></div>
+    <div class="carryover-view"><b>零組件漲價題材</b><div class="tracker-meta">追蹤起點 EP712・最後明確提及 EP724</div><div class="why">EP725 未提及，維持 EP724 的既有看空立場。</div></div>
+    <div class="carryover-view"><b>衛星供應鏈</b><div class="tracker-meta">追蹤起點 EP715・最後明確提及 EP725</div><div class="why">EP725 仍觀望。長線看好衛星運算，短期建置速度要受載重限制，連漲後不急著追。</div></div>
+    <div class="carryover-view"><b>AI 雲端／算力基礎設施</b><div class="tracker-meta">追蹤起點 EP689・最後明確提及 EP719</div><div class="why">EP725 提及新興算力出租商漲跌很大，未更新立場；維持 EP719 觀望。沒有重估整體雲端需求。</div></div>
+    <div class="carryover-view"><b>AMD（AMD）</b><div class="tracker-meta">追蹤起點 EP711・最後明確提及 EP715</div><div class="why">EP725 未提及，維持 EP715 的既有觀望立場。</div></div>
+    <div class="carryover-view"><b>ASIC 供應鏈</b><div class="tracker-meta">追蹤起點 EP713・最後明確提及 EP716</div><div class="why">EP725 未提及，維持 EP716 的既有觀望立場。</div></div>
+    <div class="carryover-view"><b>Broadcom／博通</b><div class="tracker-meta">追蹤起點 EP690・最後明確提及 EP722</div><div class="why">EP725 未提及，維持 EP722 的既有看多立場。</div></div>
+    <div class="carryover-view"><b>CPU／Socket 供應鏈</b><div class="tracker-meta">追蹤起點 EP709・最後明確提及 EP711</div><div class="why">EP725 未提及，維持 EP711 的既有看多立場。</div></div>
+    <div class="carryover-view"><b>NVIDIA</b><div class="tracker-meta">追蹤起點 EP689・最後明確提及 EP722</div><div class="why">EP725 未提及，維持 EP722 的既有觀望立場。</div></div>
+    <div class="carryover-view"><b>SpaceX</b><div class="tracker-meta">追蹤起點 EP705・最後明確提及 EP707</div><div class="why">EP725 未提及，維持 EP707 的既有看多立場。</div></div>
+  </div>
+  <div class="continuity">
+    <h3>跨視窗轉向</h3>
+    <div class="why">8 集視窗之前已有立場、進入本窗後立場不同的標的，補上滑動視窗看不到的轉折。</div>
+    <div class="xw-row" data-xw-name="台積電" data-xw-before-episode="716" data-xw-before="bullish" data-xw-first-episode="719" data-xw-first="watchful"><b>台積電</b><span class="xw-route"><span class="schip bull">EP716 看多</span> ⟶ <span class="schip watch">EP719 觀望</span></span><div class="why">轉折跨過 8 集視窗邊界，不計入本窗 KPI；最後明確表態 EP719。</div></div>
+    <div class="xw-row" data-xw-name="被動元件族群" data-xw-before-episode="702" data-xw-before="bullish" data-xw-first-episode="719" data-xw-first="watchful"><b>被動元件族群</b><span class="xw-route"><span class="schip bull">EP702 看多</span> ⟶ <span class="schip watch">EP719 觀望</span></span><div class="why">轉折跨過 8 集視窗邊界，不計入本窗 KPI；最後明確表態 EP719。</div></div>
+    <h3>本窗穩定立場</h3>
+    <div class="why">本窗至少表態 2 集、立場一致的標的；不計入轉向 KPI，但代表看法有延續。</div>
+    <div class="steady-list">
+      <span class="steady-item watch" data-steady-name="衛星供應鏈" data-steady-sentiment="watchful" data-steady-cover="8">衛星供應鏈・8集觀望・最後 EP725</span>
+      <span class="steady-item bear" data-steady-name="零組件漲價題材" data-steady-sentiment="bearish" data-steady-cover="7">零組件漲價題材・7集看空・最後 EP724</span>
+      <span class="steady-item watch" data-steady-name="台股大盤(指數)" data-steady-sentiment="watchful" data-steady-cover="6">台股大盤(指數)・6集觀望・最後 EP725</span>
+      <span class="steady-item watch" data-steady-name="AI 伺服器供應鏈" data-steady-sentiment="watchful" data-steady-cover="6">AI 伺服器供應鏈・6集觀望・最後 EP724</span>
+      <span class="steady-item watch" data-steady-name="Neo Cloud" data-steady-sentiment="watchful" data-steady-cover="4">Neo Cloud・4集觀望・最後 EP725</span>
+      <span class="steady-item bull" data-steady-name="美國 AI 應用端" data-steady-sentiment="bullish" data-steady-cover="3">美國 AI 應用端・3集看多・最後 EP725</span>
+      <span class="steady-item bull" data-steady-name="軟體/SaaS" data-steady-sentiment="bullish" data-steady-cover="3">軟體/SaaS・3集看多・最後 EP725</span>
+      <span class="steady-item watch" data-steady-name="Anthropic（ANT）" data-steady-sentiment="watchful" data-steady-cover="3">Anthropic（ANT）・3集觀望・最後 EP725</span>
+      <span class="steady-item watch" data-steady-name="硬體股（跨市場）" data-steady-sentiment="watchful" data-steady-cover="3">硬體股（跨市場）・3集觀望・最後 EP724</span>
+      <span class="steady-item watch" data-steady-name="台灣中小型股／櫃買指數" data-steady-sentiment="watchful" data-steady-cover="3">台灣中小型股／櫃買指數・3集觀望・最後 EP723</span>
+      <span class="steady-item bear" data-steady-name="記憶體族群" data-steady-sentiment="bearish" data-steady-cover="3">記憶體族群・3集看空・最後 EP722</span>
+      <span class="steady-item watch" data-steady-name="一般網通設備" data-steady-sentiment="watchful" data-steady-cover="2">一般網通設備・2集觀望・最後 EP725</span>
+      <span class="steady-item watch" data-steady-name="AI 雲端／算力基礎設施" data-steady-sentiment="watchful" data-steady-cover="2">AI 雲端／算力基礎設施・2集觀望・最後 EP719</span>
+    </div>
+  </div>
+</div>
+
+<div class="block" id="moves">
+  <h2>部位與風控揭露<span class="en">POSITION &amp; RISK DISCLOSURES・44 筆</span></h2>
+  <div class="snapshot">
+    <h3>目前可確認部位快照（截至 EP725）</h3>
+    <div class="why">只列有本人部位證據、且之後沒有同名揭露更新的項目；「最後揭露」越舊，越可能已變動。⭐ 只標在這張快照。</div>
+    <table class="position-snapshot">
+      <thead><tr><th>部位</th><th>狀態</th><th>最後揭露</th></tr></thead>
+      <tbody>
+      <tr data-ms-episode="725" data-ms-ticker="Anthropic（ANT）"><td><span class="own">⭐</span>Anthropic（ANT）</td><td>本人再確認持有<div class="ms-note">談分段移動停利，沒有說已賣出。取消的是 Claude 訂閱，未報持股比重。</div></td><td class="ms-last">EP725<div class="ms-note">本集</div></td></tr>
+      <tr data-ms-episode="724" data-ms-ticker="老 AI 或設備股（未具名）"><td><span class="own">⭐</span>老 AI 或設備股（未具名）</td><td>上集仍有布局<div class="ms-note">這次只說參與很低。個股、比重和市場沒有更新，可能與早先硬體重疊。</div></td><td class="ms-last">EP724<div class="ms-note">1 集前</div></td></tr>
+      <tr data-ms-episode="723" data-ms-ticker="中小型股（未具名）"><td><span class="own">⭐</span>中小型股（未具名）</td><td>當時小額加碼<div class="ms-note">本集沒有新的買賣明細。</div></td><td class="ms-last">EP723<div class="ms-note">2 集前</div></td></tr>
+      <tr data-ms-episode="723" data-ms-ticker="台指期（契約未明）"><td><span class="own">⭐</span>台指期（契約未明）</td><td>當時買早未回本<div class="ms-note">沒有更新平倉與損益。</div></td><td class="ms-last">EP723<div class="ms-note">2 集前</div></td></tr>
+      <tr data-ms-episode="723" data-ms-ticker="小市值持股（未具名）"><td><span class="own">⭐</span>小市值持股（未具名）</td><td>當時部分已到單檔上限<div class="ms-note">可能與同集加碼重疊，不能重算。</div></td><td class="ms-last">EP723<div class="ms-note">2 集前</div></td></tr>
+      <tr data-ms-episode="723" data-ms-ticker="電信股、博弈股（未具名）"><td><span class="own">⭐</span>電信股、博弈股（未具名）</td><td>當時已配置<div class="ms-note">未報本集股數或調整。</div></td><td class="ms-last">EP723<div class="ms-note">2 集前</div></td></tr>
+      <tr data-ms-episode="723" data-ms-ticker="現金（整體配置）"><td><span class="own">⭐</span>現金（整體配置）</td><td>當時還有現金<div class="ms-note">參與低無法換算成現金比率。</div></td><td class="ms-last">EP723<div class="ms-note">2 集前</div></td></tr>
+      <tr data-ms-episode="721" data-ms-ticker="AI 硬體（未具名）"><td><span class="own">⭐</span>AI 硬體（未具名）</td><td>當時低比重<div class="ms-note">不確定是否和後來的老 AI 屬於同一批。</div></td><td class="ms-last">EP721<div class="ms-note">4 集前</div></td></tr>
+      </tbody>
+    </table>
+    <h3>8 集揭露明細</h3>
+  </div>
+  <div class="why">44 筆是 8 集所有本人部位、交易、規則與規劃揭露，不等於 44 次成交。每列只列動作，點「…」看說明與保留意見。</div>
+  <div class="grp buy">▲ 已執行買進／加碼(2)</div>
+  <table>
+    <tr><th>EP</th><th>標的</th><th>動作／狀態</th></tr>
+    <tr><td class="ep">EP718</td><td>非 AI 相關股票（未具名）</td><td>買進／本日已試買非 AI 相關股票<details class="row-detail"><summary>…</summary>；主持人自述今天有在買與 AI 關聯較低的股票，開始看低估值及股息角度；沒有可靠具名公司、數量、成本或完整現有庫存清單。</details></td></tr>
+    <tr><td class="ep">EP723</td><td>中小型股（未具名）</td><td>加碼／錄音日少量加碼中小型股<details class="row-detail"><summary>…</summary>；他說今天再買一點中小。先前買得太快，這次已收斂。沒公布公司、金額，也沒有指名加碼的是哪一檔舊部位。</details></td></tr>
+  </table>
+  <div class="grp sell">▼ 已執行減碼／降曝險／出場(2)</div>
+  <table>
+    <tr><th>EP</th><th>標的</th><th>動作／狀態</th></tr>
+    <tr><td class="ep">EP719</td><td>整體股票部位（未具名）</td><td>減碼／近幾天已減碼，騰出部分現金<details class="row-detail"><summary>…</summary>；上集談反彈後再加現金；本集明說過去幾天持續調整。沒有揭露賣出哪一檔、部位剩多少，或證明是 NVIDIA、SpaceX 或整個衛星部位。</details></td></tr>
+    <tr><td class="ep">EP720</td><td>整體股票部位（未具名）</td><td>減碼／已持續減少部分中大型動能與題材硬體<details class="row-detail"><summary>…</summary>；本集補充已執行減碼的類型，未列個股及金額。主持人說現在已在留現金，估約一成半至兩成；這比前集的規劃更進一步，但不是對帳單數字。其長期做法仍保留大部分部位，沒有轉空手。</details></td></tr>
+  </table>
+  <div class="grp hold">◆ 持有／部位與歷史交易回顧(24)</div>
+  <table>
+    <tr><th>EP</th><th>標的</th><th>動作／狀態</th></tr>
+    <tr><td class="ep">EP718</td><td>指數部位（契約未明）</td><td>歷史交易回顧／本波已執行指數試買，最低處停止加碼<details class="row-detail"><summary>…</summary>；問答回顧本波一路試買使現金不高，低點因擔心看錯而停止再買。這是已發生交易的回顧，不當本集新增同筆成交，也不證明目前契約或數量。</details></td></tr>
+    <tr><td class="ep">EP719</td><td>太陽能相關股票（未具名）</td><td>歷史交易回顧／數月前已執行太陽能相關交易<details class="row-detail"><summary>…</summary>；他回顧數月前做過未具名太陽能相關股票，有賺有賠、整體獲利不多。沒有新成交、賣出時間或目前庫存資訊。</details></td></tr>
+    <tr><td class="ep">EP720</td><td>Anthropic（ANT）</td><td>持有／目前持有，未揭露新買單<details class="row-detail"><summary>…</summary>；可確認是本人現有的具名曝險。節目沒有說何時買、是否此次新增、成本、比重或是否會加碼。</details></td></tr>
+    <tr><td class="ep">EP720</td><td>設備股（未具名）</td><td>持有／前次已買，現在放著等<details class="row-detail"><summary>…</summary>；回顧前次設備股，買入時本益比約10倍、後來約6倍；因流動性不足及原有配置上限，選擇先等。沒有新買、賣出量、具名公司或可確認的實際權重。</details></td></tr>
+    <tr><td class="ep">EP720</td><td>Teladoc Health（TDOC）</td><td>歷史交易回顧／已執行買進，後來停損<details class="row-detail"><summary>…</summary>；主持人說以前買過，行情惡化前已認賠。不是本集新交易，也不是現有持股。</details></td></tr>
+    <tr><td class="ep">EP720</td><td>Bill Ackman 的 SPAC（歷史 PSTH）</td><td>歷史交易回顧／已執行的舊交易回述<details class="row-detail"><summary>…</summary>；主持人以好像形容先前買過，並回顧虧損經驗。用同期上市載具查核名稱，不推定具體成交、不併入現有持倉。</details></td></tr>
+    <tr><td class="ep">EP720</td><td>跌勢中試買（標的未重述）</td><td>歷史交易回顧／下跌途中已執行試買<details class="row-detail"><summary>…</summary>；回顧台股下跌途中曾買、最低段停止買。點位只定位當時市場，不等於個股成交價；本集沒有補充新的契約或個股明細。</details></td></tr>
+    <tr><td class="ep">EP720</td><td>多空配置（歷史；未具名）</td><td>歷史交易回顧／已執行過多空配置<details class="row-detail"><summary>…</summary>；過去採用過多空配置，但這次表示未建立台指空單、也沒有使用同一種配置。不是本集已放空。</details></td></tr>
+    <tr><td class="ep">EP721</td><td>AI 硬體（未具名）</td><td>低比重持有／仍有部位，等待回穩<details class="row-detail"><summary>…</summary>；本人明說手上仍有一些 AI 硬體，佔比不高，部分受到套牢。沒揭露個股、成本或本集新成交。等到回穩、事件變數收斂後才考慮加碼。</details></td></tr>
+    <tr><td class="ep">EP721</td><td>AI 伺服器代工股（歷史；未具名）</td><td>歷史交易回顧／已執行過 AI 伺服器代工股交易<details class="row-detail"><summary>…</summary>；介紹買料轉售與客供料時回想過去做過相關股票。切勿從代工業務舉例倒填技嘉或廣達，沒有具名、時點或已出清的逐筆證據。</details></td></tr>
+    <tr><td class="ep">EP721</td><td>生技股質押（歷史；未具名）</td><td>歷史交易回顧／已執行過生技股質押<details class="row-detail"><summary>…</summary>；回答信貸搭配槓桿時，回憶過去質押生技股碰到的風險。未具名，沒有現有槓桿或新操作。</details></td></tr>
+    <tr><td class="ep">EP722</td><td>空單（歷史；未具名）</td><td>歷史交易回顧／已執行過較多空單<details class="row-detail"><summary>…</summary>；回顧以前弱市曾上較多空單，沒有具名、規模或時點以外的細節，不算這波操作。</details></td></tr>
+    <tr><td class="ep">EP723</td><td>台指期（契約未明）</td><td>持有／本波已沿途買進，反彈後仍未回本<details class="row-detail"><summary>…</summary>；先前進場偏早，這次重申指數是核心。後續明說會用台指期；沒有交代契約月、口數或今天是否另買期貨。</details></td></tr>
+    <tr><td class="ep">EP723</td><td>Anthropic（ANT）</td><td>持有／再度自述有買，未披露本集新單<details class="row-detail"><summary>…</summary>；原音是 Anthropic，逐字稿的 FRP 為誤辨。承接 EP720 的持有揭露；這次一邊批評管理層說法，一邊重申自己有買。沒有交代加減碼、數量或成本。</details></td></tr>
+    <tr><td class="ep">EP723</td><td>小市值持股（未具名）</td><td>持有／手上仍有部分市值在百億以下的股票<details class="row-detail"><summary>…</summary>；他認為自己買得便宜，又不易出場。部分股票先前越買越套，已到單一標的上限；不能把今天的小額加碼指定給這幾檔。</details></td></tr>
+    <tr><td class="ep">EP723</td><td>電信股、博弈股（未具名）</td><td>持有／本人透露現有配置包含這兩類<details class="row-detail"><summary>…</summary>；可投入標的少，就讓部分資金暫時停在相對安全的地方。未說市場、持股名稱與買進日。後面中華電信是擁擠風險的例子。</details></td></tr>
+    <tr><td class="ep">EP723</td><td>現金（整體配置）</td><td>持有／目前保留部分現金，前陣子股票比重曾低於八成<details class="row-detail"><summary>…</summary>；他打算繼續留現金。先前股票比重下降，是照條件出場後找不到合適替代；不是披露今天又減碼，也未報目前比例。</details></td></tr>
+    <tr><td class="ep">EP724</td><td>整體公開市場部位</td><td>現況／出國前已降低操作強度，總部位中性<details class="row-detail"><summary>…</summary>；上集還在規劃假期少做，這次自述已提早結帳。沒有揭露賣掉哪一檔、減了多少或現金占比，中性也無法換算成固定持股率。</details></td></tr>
+    <tr><td class="ep">EP724</td><td>老 AI 或設備股（未具名）</td><td>持有／仍有布局老 AI 或老設備<details class="row-detail"><summary>…</summary>；他說自己仍有布局一些前波被認為漲完的股票。挑選條件是實際用量上升、價格合理、業績守得住。時間、市場和個股未交代，無法判作本日新增。</details></td></tr>
+    <tr><td class="ep">EP724</td><td>Broadcom／博通</td><td>歷史交易回顧／已執行配置，回顧美股時形容手上很多博通<details class="row-detail"><summary>…</summary>；談美股帳戶見高後的成績時提到 AVGO。可確認那段期間有相當部位，沒說買賣日期、是否已賣或現在還剩多少。</details></td></tr>
+    <tr><td class="ep">EP724</td><td>美股軟體與資安（未具名）</td><td>歷史交易回顧／已執行配置，年度內也押到軟體和資安<details class="row-detail"><summary>…</summary>；兩個方向都有參與，帳戶仍受其他沒漲的股票拖累。沒有點名，不能把後面介紹的資安公司填入他的持股。</details></td></tr>
+    <tr><td class="ep">EP725</td><td>Anthropic（ANT）</td><td>持有／本集再確認，採分段移動停利<details class="row-detail"><summary>…</summary>；他仍要保有前沿模型的市場曝險，但對公司信心低，擔心跳空。條件不對就離場是計畫；退訂 Claude 是消費行為。未披露本集新增、減碼、成本或比重。</details></td></tr>
+    <tr><td class="ep">EP725</td><td>整體操作</td><td>現況／參與度低<details class="row-detail"><summary>…</summary>；他自稱旁觀者，提到要出國。低參與不代表空手，沒有重報現金比例或已賣出的個股。</details></td></tr>
+    <tr><td class="ep">EP725</td><td>整骨服務相關股票（未具名）</td><td>歷史交易回顧／多年前已執行跟買<details class="row-detail"><summary>…</summary>；他回憶跟著彼得林區買過一檔，形容結果接近歸零。沒有足夠線索確認公司、代號、實際損益或目前持倉。</details></td></tr>
+  </table>
+  <div class="grp plan">◇ 規劃／規則／觀察（非成交紀錄）(16)</div>
+  <table>
+    <tr><th>EP</th><th>標的</th><th>動作／狀態</th></tr>
+    <tr><td class="ep">EP718</td><td>現金與槓桿規則</td><td>規劃／反彈後提高現金，當前不使用槓桿<details class="row-detail"><summary>…</summary>；主持人明說目前現金水位偏低，想趁後續反彈逐步提高；不使用槓桿與保留流動性是當前原則。沒有公布現金比例，不能把想提高寫成已大幅提高。</details></td></tr>
+    <tr><td class="ep">EP718</td><td>高波動題材與低 AI 關聯配置</td><td>規劃／小配高波動題材，搭配較低 AI 關聯方向<details class="row-detail"><summary>…</summary>；他談到少量高 beta 題材與較低 AI 關聯、可看股息的配置方向，並承認預期報酬下修。衛星是題材例子，不確認已持有某家衛星公司，也不把近音杠桿解讀成已開槓桿。</details></td></tr>
+    <tr><td class="ep">EP718</td><td>美國公債</td><td>條件規劃／信用壓力升級時考慮債券<details class="row-detail"><summary>…</summary>；若信用問題擴成系統性風險，才考慮往債券方向調整；特別提到美債可考量。未確認成交、年期、殖利率或債券基金。</details></td></tr>
+    <tr><td class="ep">EP719</td><td>現金與股票曝險</td><td>規劃／準備留約15–20%現金<details class="row-detail"><summary>…</summary>；這是預計準備的現金比重，沒有公布目前實際比例或採用的計算分母；不把目標寫成已達成，也不從股票曝險討論推出票券、債券或開槓桿。</details></td></tr>
+    <tr><td class="ep">EP719</td><td>0050（替孩子長期配置）</td><td>規劃／維持原有替孩子買入的長期配置<details class="row-detail"><summary>…</summary>；主持人說原本就在替孩子買，往後會繼續。這不是宣告本集新成交、自己的具名交易部位或買進 VTI／VT。</details></td></tr>
+    <tr><td class="ep">EP720</td><td>增加參與（條件；未具名）</td><td>規劃／等修正時強勢延續再評估參與<details class="row-detail"><summary>…</summary>；若修正時相關族群仍往上，才更確認主線並評估怎麼增加參與。沒有宣告加碼資安、軟體或衛星。</details></td></tr>
+    <tr><td class="ep">EP721</td><td>非科技民間消費（未具名）</td><td>規劃／找低 AI 連動的暫時配置<details class="row-detail"><summary>…</summary>；傾向找形態及近期營收獲利可驗證、受 AI 硬體調查影響較小的題材。Costco 與 Apple 是解釋市場集中買盤的例子，不是主持人公布的買單。</details></td></tr>
+    <tr><td class="ep">EP721</td><td>高估值防禦股多空搭配（未具名）</td><td>觀察／評估多空配置，未揭露執行<details class="row-detail"><summary>…</summary>；認為 Burry 做空被追高的非 AI 股票有戰略邏輯，問題是相對做多哪邊。主持人仍在思考，未披露自己有空單。</details></td></tr>
+    <tr><td class="ep">EP722</td><td>短線配置與放空（未具名）</td><td>狀態更新／這一波沒執行前述配置調整或空單<details class="row-detail"><summary>…</summary>；指本波他討論的反彈受阻和可能的空方避險，明說自己沒做。量化朋友有做是第三方。這不抹去前幾集已披露的減碼，也不證明目前零持倉。</details></td></tr>
+    <tr><td class="ep">EP722</td><td>整體多方曝險（未具名）</td><td>規劃／繼續偏多，若弱勢延續則少買<details class="row-detail"><summary>…</summary>；長期 AI 新催化未必能預測，傾向不重演以大量空單對待弱市；進攻力道可以小些。沒有說已買、已減或現金比例。</details></td></tr>
+    <tr><td class="ep">EP722</td><td>受衝擊的零組件（未具名）</td><td>偏好／避開可識別的承壓元件<details class="row-detail"><summary>…</summary>；本人表示迴避採購調整或議價轉差的元件。不等於已賣出已知持股，也不表示立即全面下跌。</details></td></tr>
+    <tr><td class="ep">EP723</td><td>現金與假期配置</td><td>規劃／續留現金，指數或大型股作核心、搭配部分小型股<details class="row-detail"><summary>…</summary>；假期減少主動操作。約八成是現在考慮的上限，生活準備金平常不動，極端急跌才可能再動用一點。</details></td></tr>
+    <tr><td class="ep">EP723</td><td>整體曝險調節</td><td>條件式／持續做對、有獲利再放大<details class="row-detail"><summary>…</summary>；自覺現在多做多錯，所以不放大。即使方向猜對，也盡量不押滿。這是未來調整條件。</details></td></tr>
+    <tr><td class="ep">EP724</td><td>美國 AI 應用端與資安服務</td><td>觀察／認同美股軟體變現、遊戲降本與資安需求<details class="row-detail"><summary>…</summary>；他同意聽眾提出的前兩個方向，表示也在看。認同研究方向，不表示已經逐檔下單。</details></td></tr>
+    <tr><td class="ep">EP725</td><td>一般網通設備</td><td>觀察／假設交易會先看用戶端設備<details class="row-detail"><summary>…</summary>；他說若自己要做會先看 CPE，敘述其他人湧進瑞昱、達發時，沒有說自己也買。</details></td></tr>
+    <tr><td class="ep">EP725</td><td>Neo Cloud</td><td>觀察／回顧當時未參與的原因<details class="row-detail"><summary>…</summary>；他當時顧慮風險，錯過一段漲幅。後來有業者重挫，沒有說自己做空，也沒有把聽眾的 NBIS 算成自己的交易。</details></td></tr>
+  </table>
+</div>
+
+<div class="block" id="laws">
+    <h2>投資心法<span class="en">PRINCIPLES</span></h2>
+    <div class="law"><h3>EP719｜貨架空了，股價沒動</h3><p class="q">「這東西還很缺的<br>可是不漲就是不漲」</p><p class="p">市場可能在缺貨之前就漲過一輪。看到零件還缺，先回頭看當初買盤在期待什麼。</p></div>
+    <div class="law"><h3>EP720｜買價只寫在自己的帳上</h3><p class="q">「股票不在意你買多少錢,<br>股票也不知道你買多少錢,」</p><p class="p">他談到一檔想賣也不容易賣的設備股。比起等回本，進場前先問自己：如果看錯了，這個量出得去嗎？</p></div>
+    <div class="law"><h3>EP721｜晚一點買，換一點把握</h3><p class="q">「就是要買也是等它回穩之後<br>我寧願就是成本買高一點」</p><p class="p">他手上有被套住的 AI 硬體。等出貨、收款的疑慮少一點再考慮加碼，就算買貴一點也能接受。</p></div>
+    <div class="law"><h3>EP724｜回測跑完，交易才開始</h3><p class="q">「你很會回測不代表<br>你很會做交易<br>那根本就兩件事」</p><p class="p">AI 可以加快測試。真金白銀進場之後，成交價格、部位大小和臨場決定都會改變結果。</p></div>
+    <div class="law"><h3>EP725｜別用自己的帳單估整個市場</h3><p class="q">「當你看到一個所謂的很大的機會<br>會不會只有你願意花錢<br>然後別人不願意花錢」</p><p class="p">他玩遊戲能把禮包全買了，別人可能只買月卡。看 AI 也一樣，重度用戶願意升級，還得看普通用戶明年會不會續訂。</p></div>
+  </div>
+  <div class="block" id="watch">
+    <h2>先放著觀察<span class="en">WATCHLIST</span></h2>
+    <p class="why">沿著這八集的疑問，下一輪可以這樣查。以下是整理者的追蹤方向。</p>
+    <ul class="watch-list">
+      <li><b>ANT 留得住誰？</b>把個人訂閱、企業續約和實際用量分開。社群上有多少人喊退訂，和公司少收多少錢，中間還差一份帳。</li>
+      <li><b>軟體公司省下的錢去了哪裡？</b>同一項服務若改用更便宜的模型，對照售價、付費客戶數和毛利率。若同步降價，客戶可能拿走大部分好處。</li>
+      <li><b>資安平台有沒有多收費？</b>留意既有客戶加購幾項服務、續約金額有沒有增加。把產品包在一起賣，也可能只是折扣更多。</li>
+      <li><b>網通晶片何時補貨？</b>先查哪些舊設備必須換，再看標案、設備出貨和廠商庫存。若只是消化舊料，不能先算進 MRVL 或台灣晶片廠的新訂單。</li>
+      <li><b>衛星進度趕得上期待嗎？</b>對照實際發射次數、單次載重及設備交付。市場估的遠期容量，還要拆成每年能做多少。</li>
+    </ul>
+  </div>
+  <div class="block" id="mood">
+    <h2>情緒與筆記<span class="en">REFLECTION</span></h2>
+    <div class="mood">他讓幾個 AI 分工，一個查數字、一個看公司、一個找社群說法，最後再統整。他用得越順，越願意付錢，卻也發現換個模型並不難。這正是他這集的兩種心情：當用戶，選擇越多越好；當股東，最想知道客戶為什麼還會留下來。</div>
+    <p class="check-note"><b>回聽 EP725：</b><a href="https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml">股癌官方 RSS</a>。01:46 持有 ANT，02:24 移動停利，03:56 偏好巨頭，12:08 假設參與網通，13:46 庫存與補貨，15:31 衛星載重，17:21 退訂與升級，21:44 AI 研究分工，25:55 小雲商，26:51 軟體整合，31:51 NBIS 來信，39:17 思科提問，40:38 資安行情，46:14 早年跟單。</p>
+    <p class="check-note"><b>五句原話：</b>EP719 46:40、EP720 46:33、EP721 27:56、EP724 36:36、EP725 30:04。引句保留逐字稿原字。本文按各集發布當時的說法整理，不把主持人的推測當成公司公告，也不把舊部位當成今天的庫存。</p>
+  </div>
+  <a class="backtop" href="#top">↑ 返回目錄</a>
+</div>
+</body>
+</html>

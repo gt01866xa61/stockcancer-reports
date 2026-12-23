@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta name="stockcancer-font-scale" content="1.5">
+  <meta name="stockcancer-layout" content="wide-1320-v1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>股癌 EP725｜退訂 Claude，為什麼還持有 ANT？｜2026-12-23</title>
+  <style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #fafaf7; font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; color: #2b2b2b; line-height: 1.75; font-size: 22.5px; /* stockcancer-font-base:15px */ padding: 32px 16px 80px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .card { background: #ffffff; border: 1px solid #ececec; border-radius: 10px; padding: 28px; margin-bottom: 22px; position: relative; }
+  .num { position: absolute; top: 14px; right: 18px; font-size: 18px; /* stockcancer-font-base:12px */ color: #b8b8b8; }
+  .sec { font-size: 18px; /* stockcancer-font-base:12px */ color: #9a9a9a; letter-spacing: 3px; margin-bottom: 6px; }
+  h1 { font-size: 33px; /* stockcancer-font-base:22px */ margin-bottom: 4px; }
+  h2 { font-size: 27px; /* stockcancer-font-base:18px */ margin-bottom: 12px; line-height: 1.5; }
+  .date { color: #9a9a9a; font-size: 19.5px; /* stockcancer-font-base:13px */ margin-bottom: 18px; }
+  .hl { color: #c2410c; font-weight: 700; }
+  .own { color: #c2410c; font-weight: 700; }
+  .core { margin: 10px 0 14px; font-weight: 500; }
+  .core .tag { font-size: 19.5px; /* stockcancer-font-base:13px */ color: #9a9a9a; margin-right: 6px; }
+  .mechanism { background: #f7f7f4; border-radius: 8px; padding: 14px 18px; margin: 12px 0; }
+  .mechanism .tag { font-size: 19.5px; /* stockcancer-font-base:13px */ color: #9a9a9a; display: block; margin-bottom: 4px; }
+  .note { font-size: 19.5px; /* stockcancer-font-base:13px */ color: #8a8a8a; padding-left: 18px; margin: 6px 0; }
+  .note::before { content: "➤ "; color: #b0b0b0; }
+  .risk { background: #fdf6e3; border-radius: 8px; padding: 12px 16px; margin: 12px 0; font-size: 21px; /* stockcancer-font-base:14px */ }
+  .action { background: #fff5ec; border-radius: 8px; padding: 12px 16px; margin: 12px 0 0; font-size: 21px; /* stockcancer-font-base:14px */ }
+  .stock-group { margin: 10px 0; }
+  .gl { font-size: 18.75px; /* stockcancer-font-base:12.5px */ color: #9a9a9a; margin-bottom: 4px; }
+  .ticker { display: inline-block; background: #f4f4f0; border-radius: 6px; padding: 2px 9px; margin: 3px 4px 3px 0; font-size: 20.25px; /* stockcancer-font-base:13.5px */ }
+  .ticker code { color: #a0a0a0; font-size: 18px; /* stockcancer-font-base:12px */ margin-left: 3px; font-family: inherit; }
+  blockquote { border-left: 3px solid #e0e0da; padding: 8px 14px; color: #6a6a6a; margin: 12px 0; font-size: 21px; /* stockcancer-font-base:14px */ background: #fbfbf9; }
+  .pills { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+  .pill { background: #f7f7f4; border-radius: 8px; padding: 10px 14px; font-size: 21px; /* stockcancer-font-base:14px */ }
+  .insight-pill { display: block; background: #f2f6fa; border-left: 4px solid #7a9cbf; border-radius: 8px; padding: 11px 15px; font-size: 21.75px; /* stockcancer-font-base:14.5px */ color: #2b2b2b; text-decoration: none; margin-bottom: 8px; }
+  .insight-pill:hover { background: #eaf1f7; }
+  .navpills { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+  .navpills a { background: #f7f7f4; border-radius: 6px; padding: 4px 10px; font-size: 19.5px; /* stockcancer-font-base:13px */ color: #2b2b2b; text-decoration: none; }
+  .navpills a:hover { background: #ececec; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin: 12px 0; }
+  .grid3 .col h4 { font-size: 18.75px; /* stockcancer-font-base:12.5px */ color: #9a9a9a; font-weight: 500; margin-bottom: 6px; }
+  .cols3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-top: 14px; }
+  .cols3 .box { background: #f7f7f4; border-radius: 8px; padding: 14px; }
+  .cols3 .box h4 { font-size: 19.5px; /* stockcancer-font-base:13px */ color: #7a7a7a; margin-bottom: 8px; }
+  .cols3 .box ul { padding-left: 16px; font-size: 20.25px; /* stockcancer-font-base:13.5px */ }
+  .cols3 .box li { margin-bottom: 7px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 21px; /* stockcancer-font-base:14px */ }
+  th { text-align: left; color: #9a9a9a; font-weight: 500; font-size: 18.75px; /* stockcancer-font-base:12.5px */ padding: 6px 8px; border-bottom: 1px solid #ececec; }
+  td { padding: 8px; border-bottom: 1px solid #f2f2ee; vertical-align: top; }
+  .backtop { position: fixed; right: 18px; bottom: 18px; background: #2b2b2b; color: #fff; border-radius: 20px; padding: 8px 16px; font-size: 19.5px; /* stockcancer-font-base:13px */ text-decoration: none; opacity: .85; }
+  @media (max-width: 640px) { .grid3, .cols3 { grid-template-columns: 1fr; } }
+</style>
+<style id="stockcancer-font-scale-layout">
+@media (max-width: 640px) {
+  .card, section { min-width: 0; }
+  table { table-layout: fixed; max-width: 100%; }
+  th, td { white-space: normal; overflow-wrap: anywhere; word-break: break-word; }
+  .ticker, code, a { max-width: 100%; overflow-wrap: anywhere; word-break: break-word; }
+
+  #card-11 table, #moves table, #card-11 tbody, #moves tbody { display: block; width: 100%; overflow: visible; }
+  #card-11 thead, #moves tr:has(th) { display: none; }
+  #card-11 tbody tr, #moves tr:has(td) { display: block; padding: 12px 0; border-bottom: 1px solid #ececec; }
+  #card-11 td, #moves td { display: block; width: auto; min-width: 0; padding: 4px 0; border: 0; white-space: normal; }
+  #card-11 td::before, #moves td::before { font-weight: 700; color: #777; }
+  #card-11 td:nth-child(1)::before { content: '標的／部位：'; }
+  #card-11 td:nth-child(2)::before { content: '本集狀態：'; }
+  #card-11 td:nth-child(3)::before { content: '依據：'; }
+  #moves td:nth-child(1)::before { content: '集數：'; }
+  #moves td:nth-child(2)::before { content: '標的／部位：'; }
+  #moves td:nth-child(3)::before { content: '動作／狀態：'; }
+}
+  </style>
+<style id="stockcancer-wide-layout">
+.wrap { width: 100%; max-width: 1320px; }
+.card, .block, .grid3 > *, .cols3 > * { min-width: 0; }
+.grid3, .cols3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ticker { max-width: 100%; overflow-wrap: anywhere; }
+
+.story p, .why, .watchlist li, .mood,
+.card > .core, .card > .note, .card > .mechanism,
+.card > .risk, .card > .action, .card > blockquote {
+  max-inline-size: 40em;
+  overflow-wrap: anywhere;
+}
+.law .p, .law .q { max-inline-size: 40em; }
+.kpi .lab, .law .q { line-break: strict; overflow-wrap: anywhere; padding-inline-end: 1em; }
+
+@media (min-width: 1024px) {
+  .grid3, .cols3 { gap: 24px; }
+  .kpi { gap: 12px; }
+  .tgrid { gap: 16px; }
+}
+@media (max-width: 900px) and (min-width: 641px) {
+  .grid3, .cols3 { grid-template-columns: 1fr; }
+  .kpi { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .kpi .k.txt { grid-column: 1 / -1; }
+  .tgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .grid3, .cols3 { grid-template-columns: 1fr; }
+}
+  </style>
+<style id="stockcancer-card-reader-layer">
+  table.quick-view th:nth-child(1) { width: 24%; }
+  table.quick-view th:nth-child(2) { width: 13%; }
+  table.quick-view th:nth-child(3) { width: 19%; }
+  .qv-name { font-weight: 500; }
+  .qv-own { color: #c2410c; font-weight: 700; margin-right: 2px; }
+  .qv-stance { display: inline-block; border-radius: 6px; padding: 1px 8px; font-size: 18.75px; /* stockcancer-font-base:12.5px */ }
+  .qv-bullish { background: #e8f5ec; color: #166534; }
+  .qv-bearish { background: #fdecea; color: #b91c1c; }
+  .qv-watchful { background: #fdf6e3; color: #92400e; }
+  .qv-neutral { background: #f1f1ee; color: #6a6a6a; }
+  .qv-change { font-weight: 700; white-space: nowrap; }
+  .qv-up { color: #15803d; }
+  .qv-down { color: #b91c1c; }
+  .qv-shift { color: #7a5c1f; }
+  .qv-same { color: #9a9a9a; font-weight: 500; }
+  .qv-first { color: #4a6fa5; }
+  .qv-since { display: block; color: #9a9a9a; font-size: 18px; /* stockcancer-font-base:12px */ font-weight: 400; }
+  .qv-carry-line { font-size: 19.5px; /* stockcancer-font-base:13px */ color: #6a6a6a; margin: 10px 0; max-width: 40em; overflow-wrap: anywhere; }
+  .qv-carry-line .tag { color: #9a9a9a; margin-right: 6px; }
+  .pending-list { margin: 8px 0; max-width: 40em; }
+  .pending { display: inline-block; border: 1px dashed #c9b88a; color: #8a6d1f; border-radius: 6px; padding: 1px 8px; margin: 4px 6px 0 0; font-size: 18px; /* stockcancer-font-base:12px */ overflow-wrap: anywhere; }
+  details.evidence { margin-top: 14px; border-top: 1px dashed #e6e6e0; padding-top: 8px; max-width: 40em; min-width: 0; overflow-wrap: anywhere; }
+  details.evidence summary { cursor: pointer; color: #9a9a9a; font-size: 18.75px; /* stockcancer-font-base:12.5px */ }
+  details.evidence ul { padding-left: 18px; margin-top: 6px; }
+  details.evidence li { color: #8a8a8a; font-size: 19.5px; /* stockcancer-font-base:13px */ margin: 4px 0; }
+  @media (max-width: 640px) {
+    #card-2 table.quick-view thead { display: none; }
+    #card-2 table.quick-view, #card-2 table.quick-view tbody, #card-2 table.quick-view tr, #card-2 table.quick-view td { display: block; width: 100%; }
+    #card-2 table.quick-view tr { border-bottom: 1px solid #ececec; padding: 8px 0; }
+    #card-2 table.quick-view td { border: 0; padding: 2px 0; white-space: normal; }
+    #card-2 table.quick-view td:nth-child(2), #card-2 table.quick-view td:nth-child(3) { display: inline-block; width: auto; margin-right: 10px; }
+    #card-2 .qv-change { white-space: normal; }
+    #card-2 .qv-since { display: inline; margin-left: 6px; }
+  }
+</style>
+</head>
+<body>
+  <div id="top"></div>
+  <div class="wrap">
+  <div class="card" id="card-1">
+    <div class="num">1/12</div>
+    <div class="sec">本集總覽</div>
+    <h1>股癌 EP725｜退訂 Claude，為什麼還持有 ANT？</h1>
+    <div class="date">2026-12-23｜他更願意花錢用 AI，卻更懷疑只賣模型能賺多久。手上仍有 Anthropic，沒說新買或減碼。資安從平台談到網通晶片，股價比訂單跑得快。</div>
+    <div class="grid3">
+      <div class="col">
+        <h4>本人部位</h4>
+        <span class="ticker">ANT：再確認持有</span>
+        <span class="ticker">移動停利：有退場條件</span>
+        <span class="ticker">整體：出國前很少操作</span>
+      </div>
+      <div class="col">
+        <h4>美股新焦點</h4>
+        <span class="ticker">MRVL：庫存降了才補料？</span>
+        <span class="ticker">CSCO：聽眾問資安</span>
+        <span class="ticker">NBIS：聽眾舉持股例子</span>
+      </div>
+      <div class="col">
+        <h4>立場與背景</h4>
+        <span class="ticker">GOOGL、MSFT：實測工具</span>
+        <span class="ticker">NVDA：開放模型之爭</span>
+        <span class="ticker">TSM：領頭股的比喻</span>
+      </div>
+    </div>
+    <div class="sec">核心洞見</div>
+    <a class="insight-pill" href="#card-3"><b>兩種決定：</b>當用戶，他把錢花到 Grok。當股東，他不想錯過前沿模型行情，但對 ANT 設了退場條件。</a>
+    <a class="insight-pill" href="#card-4"><b>美股偏好更明確：</b>上集問誰能把用量換成營收，這集再問換掉一家有多難。算力、客戶資料和行業經驗都會影響答案。</a>
+    <a class="insight-pill" href="#card-7"><b>資安往上游走：</b>企業決定換機，設備廠可以先出庫存。Marvell 能接到多少生意，還隔著一次補貨決定。</a>
+    <a class="insight-pill" href="#card-11"><b>誰真的買了：</b>ANT 是現有持股。整骨服務股是多年前的教訓。思科和 NBIS 出自來信。三種說法不能算成同一張買單。</a>
+    <div class="sec">章節導覽</div>
+    <div class="navpills">
+      <a href="#card-2">02 立場快覽</a>
+      <a href="#card-3">03 ANT 仍在手上</a>
+      <a href="#card-4">04 巨頭與模型商</a>
+      <a href="#card-5">05 換工具後怎麼測</a>
+      <a href="#card-6">06 需求好，股價呢？</a>
+      <a href="#card-7">07 從換機追到 MRVL</a>
+      <a href="#card-8">08 CSCO、NBIS 誰說的</a>
+      <a href="#card-9">09 衛星先算載重</a>
+      <a href="#card-10">10 回撤先找對基準</a>
+      <a href="#card-11">11 實際、過去與觀望</a>
+      <a href="#card-12">12 先查收入，再查訂單</a>
+    </div>
+  </div>
+
+  <div class="card" id="card-2">
+    <div class="num">2/12</div>
+    <div class="sec">本集立場快覽</div>
+    <h2>本集立場快覽</h2>
+    <div class="core"><span class="tag">重點</span>對 AI 使用更有信心，對單靠模型收費更保留。資安長線仍看好，但資金已進來一段時間。台股只抓設備換機、晶片補貨和衛星載重幾個指標。</div>
+    <table class="quick-view">
+      <thead><tr><th>標的</th><th>本集立場</th><th>與前次比</th><th>一句理由</th></tr></thead>
+      <tbody>
+      <tr data-qv-name="Anthropic（ANT）" data-qv-sentiment="watchful" data-qv-change="same" data-qv-prev-episode="723">
+        <td class="qv-name"><span class="qv-own">⭐</span>Anthropic（ANT）</td>
+        <td><span class="qv-stance qv-watchful">觀望</span></td>
+        <td><span class="qv-change qv-same">維持</span><span class="qv-since">較 EP723</span></td>
+        <td class="qv-reason">手上還有，卻擔心外購算力和持續投資會壓低獲利；談分段移動停利。</td>
+      </tr>
+      <tr data-qv-name="科技巨頭" data-qv-sentiment="bullish" data-qv-change="first">
+        <td class="qv-name">科技巨頭</td>
+        <td><span class="qv-stance qv-bullish">看多</span></td>
+        <td><span class="qv-change qv-first">近 7 集首見</span></td>
+        <td class="qv-reason">若偏好能帶走，既有平台有機會接到從其他模型轉來的付費用戶。</td>
+      </tr>
+      <tr data-qv-name="美國 AI 應用端" data-qv-sentiment="bullish" data-qv-change="same" data-qv-prev-episode="724">
+        <td class="qv-name">美國 AI 應用端</td>
+        <td><span class="qv-stance qv-bullish">看多</span></td>
+        <td><span class="qv-change qv-same">維持</span><span class="qv-since">較 EP724</span></td>
+        <td class="qv-reason">自己願意持續付費，特別看重能替用戶查錯、追蹤資料的工具。</td>
+      </tr>
+      <tr data-qv-name="軟體/SaaS" data-qv-sentiment="bullish" data-qv-change="same" data-qv-prev-episode="724">
+        <td class="qv-name">軟體/SaaS</td>
+        <td><span class="qv-stance qv-bullish">看多</span></td>
+        <td><span class="qv-change qv-same">維持</span><span class="qv-since">較 EP724</span></td>
+        <td class="qv-reason">偏好能整合行業資料與工作流程的業者，單一功能容易被取代。</td>
+      </tr>
+      <tr data-qv-name="資安族群" data-qv-sentiment="bullish" data-qv-change="same" data-qv-prev-episode="724">
+        <td class="qv-name">資安族群</td>
+        <td><span class="qv-stance qv-bullish">看多</span></td>
+        <td><span class="qv-change qv-same">維持</span><span class="qv-since">較 EP724</span></td>
+        <td class="qv-reason">仍看好企業需求，但連續跳空後，股價可能已先反映未來業績。</td>
+      </tr>
+      <tr data-qv-name="一般網通設備" data-qv-sentiment="watchful" data-qv-change="same" data-qv-prev-episode="724">
+        <td class="qv-name">一般網通設備</td>
+        <td><span class="qv-stance qv-watchful">觀望</span></td>
+        <td><span class="qv-change qv-same">維持</span><span class="qv-since">較 EP724</span></td>
+        <td class="qv-reason">若做交易會先看用戶端設備；價格相對沒漲那麼遠，仍怕短錢撤走。</td>
+      </tr>
+      <tr data-qv-name="網通晶片" data-qv-sentiment="watchful" data-qv-change="first">
+        <td class="qv-name">網通晶片</td>
+        <td><span class="qv-stance qv-watchful">觀望</span></td>
+        <td><span class="qv-change qv-first">近 7 集首見</span></td>
+        <td class="qv-reason">設備商去完庫存再補貨，才可能傳到 Marvell 等上游業者。</td>
+      </tr>
+      <tr data-qv-name="衛星供應鏈" data-qv-sentiment="watchful" data-qv-change="same" data-qv-prev-episode="724">
+        <td class="qv-name">衛星供應鏈</td>
+        <td><span class="qv-stance qv-watchful">觀望</span></td>
+        <td><span class="qv-change qv-same">維持</span><span class="qv-since">較 EP724</span></td>
+        <td class="qv-reason">長期方向認同，短期要看載重；連漲後他會重新考慮進場時機。</td>
+      </tr>
+      <tr data-qv-name="Neo Cloud" data-qv-sentiment="watchful" data-qv-change="same" data-qv-prev-episode="723">
+        <td class="qv-name">Neo Cloud</td>
+        <td><span class="qv-stance qv-watchful">觀望</span></td>
+        <td><span class="qv-change qv-same">維持</span><span class="qv-since">較 EP723</span></td>
+        <td class="qv-reason">當時沒參與。回看急漲後的大跌，他仍在意這類算力商的風險。</td>
+      </tr>
+      <tr data-qv-name="台股大盤(指數)" data-qv-sentiment="watchful" data-qv-change="same" data-qv-prev-episode="724">
+        <td class="qv-name">台股大盤(指數)</td>
+        <td><span class="qv-stance qv-watchful">觀望</span></td>
+        <td><span class="qv-change qv-same">維持</span><span class="qv-since">較 EP724</span></td>
+        <td class="qv-reason">衛星和資安吸引資金，少數強勢股不易帶起指數，他自己也已少做。</td>
+      </tr>
+      </tbody>
+    </table>
+    <div class="qv-carry-line"><span class="tag">本集未更新立場</span><span class="qv-carry" data-qv-name="功率元件族群" data-qv-sentiment="bullish" data-qv-last-episode="702">功率元件族群（看多・EP702）</span>、<span class="qv-carry" data-qv-name="台積電" data-qv-sentiment="watchful" data-qv-last-episode="719">台積電（觀望・EP719・本集僅提及）</span>、<span class="qv-carry" data-qv-name="光通訊族群" data-qv-sentiment="bullish" data-qv-last-episode="717">光通訊族群（看多・EP717）</span>、<span class="qv-carry" data-qv-name="記憶體族群" data-qv-sentiment="bearish" data-qv-last-episode="722">記憶體族群（看空・EP722・本集僅提及）</span>、<span class="qv-carry" data-qv-name="載板/ABF" data-qv-sentiment="watchful" data-qv-last-episode="710">載板/ABF（觀望・EP710）</span>、<span class="qv-carry" data-qv-name="零組件漲價題材" data-qv-sentiment="bearish" data-qv-last-episode="724">零組件漲價題材（看空・EP724）</span>、<span class="qv-carry" data-qv-name="AI 雲端／算力基礎設施" data-qv-sentiment="watchful" data-qv-last-episode="719">AI 雲端／算力基礎設施（觀望・EP719・本集僅提及）</span>、<span class="qv-carry" data-qv-name="AMD（AMD）" data-qv-sentiment="watchful" data-qv-last-episode="715">AMD（AMD）（觀望・EP715）</span>、<span class="qv-carry" data-qv-name="ASIC 供應鏈" data-qv-sentiment="watchful" data-qv-last-episode="716">ASIC 供應鏈（觀望・EP716）</span>、<span class="qv-carry" data-qv-name="Broadcom／博通" data-qv-sentiment="bullish" data-qv-last-episode="722">Broadcom／博通（看多・EP722）</span>、<span class="qv-carry" data-qv-name="CPU／Socket 供應鏈" data-qv-sentiment="bullish" data-qv-last-episode="711">CPU／Socket 供應鏈（看多・EP711）</span>、<span class="qv-carry" data-qv-name="NVIDIA" data-qv-sentiment="watchful" data-qv-last-episode="722">NVIDIA（觀望・EP722）</span>、<span class="qv-carry" data-qv-name="SpaceX" data-qv-sentiment="bullish" data-qv-last-episode="707">SpaceX（看多・EP707）</span></div>
+    <div class="note">星號只標他這集親口確認的具名持股。沒有星號，不代表已經賣掉。</div>
+    <div class="note">與上集比較，新提到公司不等於第一次談，更不等於已買進。沒有更新的標的保留前次立場。</div>
+  </div>
+
+  <div class="card" id="card-3">
+    <div class="num">3/12</div>
+    <div class="sec">美股持倉</div>
+    <h2>他想看 ANT 業績落空，股票卻還留著</h2>
+    <div class="core"><span class="tag">重點</span>他不喜歡管理層的說法，也參與退訂 Claude。可是在美股軟體配置裡，他仍想保留前沿模型的部位。拿台積電來比喻：少了領頭股，整個產業上漲時可能跟不上。</div>
+    <blockquote>心中其實是蠻期待它有大miss,即便我們手上還是有Anthropic的持股</blockquote>
+    <div class="mechanism"><span class="tag">上集到這集，改變了什麼？</span><ol><li>持有：EP723 說買過，EP724 只有聽眾名單，EP725 本人再確認手上還有 Anthropic。</li><li>收入：他轉述年底年化經常性收入原估 90 到 95B，公司期待超過 100B。他想看退訂會不會造成大幅落差。</li><li>退場：因為擔心跳空，他說會分幾道設移動停利。情況不對就離場，沒說已經成交。</li></ol></div>
+
+
+
+    <div class="action"><b>怎麼看：</b>分別追蹤個人退訂、企業續約與實際用量，再看年末收入和原先預期差多少。</div>
+    <details class="evidence"><summary>查核附註（2）</summary><ul><li>01:24–01:50。B 指十億。數字是他口述的估計，未附研調原文，並非已公布的實績。</li><li>02:24–02:34 談風控。沒有停利價格、成本、股數、最新比重或已賣出的訊息。</li></ul></details>
+  </div>
+
+  <div class="card" id="card-4">
+    <div class="num">4/12</div>
+    <div class="sec">美股競爭格局</div>
+    <h2>花更多錢用 AI，誰能把利潤留下來？</h2>
+    <div class="core"><span class="tag">重點</span>他覺得自己愈來愈離不開 AI，換一家供應商卻愈來愈容易。因此他更偏好科技巨頭，對只交付模型、算力還得向外買的公司更保留。</div>
+
+    <div class="mechanism"><span class="tag">一張訂閱帳單，要過三關</span><ol><li>成本：算力供應商調價會影響毛利。為了保持領先，模型商又必須不斷投資。</li><li>留客：他看到 Gemini 教人帶走既有偏好。若新工具很快就上手，舊工具要靠什麼續收月費？</li><li>產品：懂法律、商務等特定行業，累積資料和信任，再把流程做完整，才是他看好的一類軟體。</li></ol></div>
+
+
+
+    <div class="action"><b>怎麼看：</b>比較同樣用量下的成本、續約率和客戶加購。若只有單一功能，特別留意模型更新能否直接替代。</div>
+    <details class="evidence"><summary>查核附註（2）</summary><ul><li>02:36、03:52、24:38、26:51。他希望 OpenAI 或有規模的對手逐步接手，沒有公布整籃科技股交易。</li><li>04:33 起談黃仁勳（NVDA）和 Hugging Face，是開放模型與競爭政策的個人解讀，非交易進度或輝達估值更新。</li></ul></details>
+  </div>
+
+  <div class="card" id="card-5">
+    <div class="num">5/12</div>
+    <div class="sec">使用者實測</div>
+    <h2>一張酒單，比漂亮的 AI 展示更能說服他</h2>
+    <div class="core"><span class="tag">重點</span>他停掉 Claude，另買 Grok Ultra 年費。先用自己懂的酒單考模型，能辨別回答是在複述搜尋結果，還是真的依價格、偏好和現場條件做取捨。</div>
+    <blockquote>當你看到一個所謂的很大的機會
+會不會只有你願意花錢
+然後別人不願意花錢</blockquote>
+    <div class="mechanism"><span class="tag">從選酒到研究美股</span><ol><li>體驗：Google（GOOGL／GOOG）和微軟（MSFT）的部分回答曾讓他失望。Google 近來有進步，Grok 與 Anthropic 在他的題目上較能推理。</li><li>分工：讓不同工具查數字、看營運、找社群說法，最後比對矛盾。再請工具按月追營收，檢查原先的判斷。</li><li>限制：重度用戶願意買最高方案，多數人可能只想付基本月費。個人願付價格不能直接乘上所有用戶。</li></ol></div>
+
+
+
+    <div class="action"><b>怎麼看：</b>找同一項真實工作，比較改用別家後要多花多少時間，並看一般客戶是否願意續訂。</div>
+    <details class="evidence"><summary>查核附註（2）</summary><ul><li>17:21–17:56 講的是消費，原有方案可抵。不是買進 Grok 相關股票，也沒有退出 ANT 的證據。</li><li>19:13、21:44、22:44、30:04 是個人測試與工作方式，沒有對 Google 或微軟股價給新方向。</li></ul></details>
+  </div>
+
+  <div class="card" id="card-6">
+    <div class="num">6/12</div>
+    <div class="sec">資安行情</div>
+    <h2>等你看到連續跳空，錢可能早就進去了</h2>
+    <div class="core"><span class="tag">重點</span>上集他覺得企業願意為統包服務多付錢，這集仍看好資安。他提醒，財報要一兩年才看得到的成長，股價可能已先跑完。</div>
+
+    <div class="mechanism"><span class="tag">把產業、價格和交易量分開</span><ol><li>產業：企業會盤點風險，也可能找在地資服與系統整合商，一起處理原廠軟體和網通設備。</li><li>價格：部分資安軟體已漲很高。台灣設備和晶片相對沒那麼遠，但同樣有短線資金撤走的風險。</li><li>成交：盤面選項少，買盤會擠進少數股票。部位一大，賣出時可能自己把價格壓下去。</li></ol></div>
+
+
+
+    <div class="action"><b>怎麼看：</b>上集的 PANW、CRWD、NET、OKTA、FTNT、ZS 都沒新個股結論。後續可比對續約金額、實際加購和折扣。</div>
+    <details class="evidence"><summary>查核附註（2）</summary><ul><li>16:00–17:05、40:38–41:00。記憶體只用來說明業績和股價的時間差。</li><li>39:14 資安硬體問題出自聽眾。回答中的大幅上漲與回檔是舉例，不能當作思科或台股目標價。</li></ul></details>
+  </div>
+
+  <div class="card" id="card-7">
+    <div class="num">7/12</div>
+    <div class="sec">網通供應鏈</div>
+    <h2>銀行想升級，Marvell 何時才接到單？</h2>
+    <div class="core"><span class="tag">重點</span>本集多追了一層美股供應鏈。客戶想提高安全性，不代表馬上換設備；設備開始出貨，也不代表晶片商這季就得加產。</div>
+
+    <div class="mechanism"><span class="tag">依序確認三個動作</span><ol><li>客戶：先找系統整合商盤點，確認哪些設備可更新、哪些必須換機，也可能自行招標。</li><li>設備商：若真的換機，先看用戶端設備（CPE）和交換器。主持人說若要做交易，會先看前者。</li><li>晶片商：現有庫存用到不夠才補料。他以美國的 Marvell（MRVL）為例，台股則看到資金湧入瑞昱與達發。</li></ol></div>
+
+
+    <div class="pending-list"><span class="pending">待確認：實際換機比例、設備庫存與晶片補單</span></div>
+
+    <div class="action"><b>怎麼看：</b>先比設備出貨和庫存，再看上游訂單。若只是原本就會做的規格升級，別重複計算需求。</div>
+    <details class="evidence"><summary>查核附註（2）</summary><ul><li>12:08 是假設。13:46–14:32 回聽為 Marvell；他沒有說自己買入，也未證實特定客戶訂單。</li><li>後量子遷移、既有設備功能和實際標案應分開。單靠一項規格，無法認定整套系統已完成防護。</li></ul></details>
+  </div>
+
+  <div class="card" id="card-8">
+    <div class="num">8/12</div>
+    <div class="sec">美股逐項對照</div>
+    <h2>兩個美股名字來自聽眾，沒有本人的買單</h2>
+    <div class="core"><span class="tag">重點</span>思科出現在資安提問，Nebius 出現在持股故事。主持人對新興算力出租商的回顧，反而是解釋自己當時為什麼沒做。</div>
+
+    <div class="mechanism"><span class="tag">和 EP724 相比</span><ol><li>新提｜Cisco（CSCO）：來信問工業電腦、網通與台灣小型股。他談資金擁擠，沒有證實合作或給個股評級。</li><li>新提｜Nebius（NBIS）：來信回顧另一位聽眾買了股票、不賣也是一種選擇。無法據此推算主持人部位。</li><li>再談｜Neo Cloud：他當時因風險沒參與，確實錯過急漲，但後續也見到深跌。沒有說自己放空。</li></ol></div>
+
+
+
+    <div class="action"><b>怎麼看：</b>未更新｜上集的 AVGO 是年內部位回顧。JPM、ARM、INTC、AMD、APP、PLTR 也未得到新判斷。</div>
+    <details class="evidence"><summary>查核附註（2）</summary><ul><li>25:54、31:50、39:17。個股由誰提到、是否表態與有無成交，是三件不同的事。</li><li>前集提到的大型 AI 或設備持股仍未具名，不能直接認作 AVGO、NVDA 或其他特定公司。</li></ul></details>
+  </div>
+
+  <div class="card" id="card-9">
+    <div class="num">9/12</div>
+    <div class="sec">台股指標</div>
+    <h2>衛星故事看得遠，設備一次能送多少？</h2>
+    <div class="core"><span class="tag">重點</span>他仍相信衛星運算的長期方向，但若要判斷近幾年能做到多大，先得看火箭能載多少設備。股價連漲幾根之後，他對介入時點更猶豫。</div>
+
+    <div class="mechanism"><span class="tag">同一個故事，兩種時間尺度</span><ol><li>市場傳聞：他看到有人估到 2028 或 2029 就能到 5 GW。這裡談的是功率，和手機通訊世代無關。</li><li>他的判斷：考慮實際載重，他認為有幾 MW 就很不錯。兩者差距很大，需先核對各自指的是哪些設備和期間。</li><li>台股盤面：衛星和資安集中吸引資金，卻不一定帶得動整個市場。他本人正準備旅行，參與已很低。</li></ol></div>
+
+
+    <div class="pending-list"><span class="pending">待確認：可運送的重量及已啟用的運算容量</span></div>
+
+    <div class="action"><b>怎麼看：</b>追實際發射頻率、單次有效載重與已交付設備。把規劃容量和已上線容量分開。</div>
+    <details class="evidence"><summary>查核附註（2）</summary><ul><li>15:31–15:58 回聽原音，GW 與 MW 是功率量級。前者是市場說法，後者是他的判斷，均非公司指引。</li><li>本集沒有確認特定發射商、台灣供應商訂單或衛星股新成交。</li></ul></details>
+  </div>
+
+  <div class="card" id="card-10">
+    <div class="num">10/12</div>
+    <div class="sec">帳戶與生活</div>
+    <h2>跌得比指數少，回家還能不能好好說話？</h2>
+    <div class="core"><span class="tag">重點</span>他回憶七月淨值回落拖得較久，十一月起初跌得較少，反彈後再跌仍受傷。帳戶好壞要找相近指數比較，自己能承受多少則看日常反應。</div>
+    <blockquote>就是你一定會降到某個地方
+你就會發現說
+你是很祥和的</blockquote>
+    <div class="mechanism"><span class="tag">先比績效，再看部位</span><ol><li>基準：科技股帳戶可以對照費城半導體指數或台灣電子指數。大盤回落 20%、帳戶回落 10% 是示範，並非他的報酬。</li><li>情緒：如果滿倉讓人把情緒帶回家，就降到五成；若還是不行，再降到兩成。這是教學，不是他的調倉紀錄。</li><li>跟單：他喜歡彼得林區的書，也曾跟買整骨相關股票，結果幾乎賠光。讀懂一個人的方法，比知道他買了什麼更重要。</li></ol></div>
+
+
+
+    <div class="action"><b>怎麼看：</b>回顧帳戶時，把相對指數的表現、持股集中度和生活受影響的程度分別記下來。</div>
+    <details class="evidence"><summary>查核附註（2）</summary><ul><li>42:10–43:01 為主持人回顧及績效比較。前面提到接近翻倍的是來信者。</li><li>45:14–45:27 是部位示範。46:10–46:15 是多年前的舊單，沒有足夠資訊辨認股票。</li></ul></details>
+  </div>
+
+  <div class="card" id="card-11">
+    <div class="num">11/12</div>
+    <div class="sec">本人部位與操作</div>
+    <h2>ANT 仍持有；本集沒披露具名新買或減碼</h2>
+
+    <table>
+      <thead><tr><th>標的／部位</th><th>本集狀態</th><th>依據</th></tr></thead>
+      <tbody>
+      <tr>
+        <td><span class="own">⭐</span>Anthropic（ANT）</td>
+        <td>本人再確認持有。說會分段移動停利。</td>
+        <td>01:46、02:24。沒有說觸發或賣出，未報股數與成本。</td>
+      </tr>
+      <tr>
+        <td>整體操作</td>
+        <td>自述現在很少參與。</td>
+        <td>11:14、16:33。出國前觀察為主，不代表已清倉。</td>
+      </tr>
+      <tr>
+        <td>過去買過｜整骨相關股票</td>
+        <td>多年前跟買，結果幾乎歸零。</td>
+        <td>46:14。未具名，這次沒有新的買賣或持有證據。</td>
+      </tr>
+      <tr>
+        <td>當時沒做｜Neo Cloud</td>
+        <td>回顧當時風險太高，沒有參與。</td>
+        <td>25:55。NBIS 是來信裡別人的故事。</td>
+      </tr>
+      <tr>
+        <td>假設操作｜CPE、衛星</td>
+        <td>換機若要做會先看 CPE。衛星連漲後猶豫。</td>
+        <td>12:08、15:51。瑞昱、達發是他看到其他人去買。</td>
+      </tr>
+      <tr>
+        <td>未更新｜前集舊部位</td>
+        <td>老 AI、設備、台指期、中小型股與現金。</td>
+        <td>未報最新比重。AVGO 只在上集回顧年內部位。</td>
+      </tr>
+      </tbody>
+    </table>
+    <div class="note">這次確定付錢升級的是 Grok Ultra，確定停掉的是 Claude 訂閱。這兩筆都不是股票交易。</div>
+  </div>
+
+  <div class="card" id="card-12">
+    <div class="num">12/12</div>
+    <div class="sec">下集追蹤</div>
+    <h2>下一次用什麼資料驗證？</h2>
+    <div class="cols3">
+      <div class="box">
+        <h4>美股｜模型與軟體</h4>
+        <ul><li>ANT：分開看個人退訂與企業續約，再比年末收入和算力成本。</li><li>GOOGL、GOOG、MSFT：比較換平台需要多久，哪些功能真的能帶動續費。</li><li>NVDA：留意模型開放程度和算力需求，政策意見與公司獲利分開。</li></ul>
+      </div>
+      <div class="box">
+        <h4>美股｜資安與網通</h4>
+        <ul><li>PANW、CRWD 等平台：客戶有沒有提高整套服務的付費金額？</li><li>CSCO：先看實際設備採購。MRVL：再看設備商庫存是否低到需要補晶片。</li><li>NBIS：若追蹤新興算力商，分清簽約、上線和實際收款時間。</li></ul>
+      </div>
+      <div class="box">
+        <h4>台股｜只留指標</h4>
+        <ul><li>瑞昱、達發：分辨原本就會有的升級與額外資安需求。</li><li>衛星：以實際載重與設備交付核對遠期功率。</li><li>台積電（TSM）：本集是參與行情的比喻，等新的獲利或持股說法。</li></ul>
+      </div>
+    </div>
+  </div>
+  </div>
+  <a class="backtop" href="#top">↑ 目錄</a>
+</body>
+</html>
